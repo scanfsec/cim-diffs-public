@@ -421,7 +421,7 @@ curl -s https://raw.githubusercontent.com/<user>/<repo>/main/X2D_II_100C/1.1.8.6
   | gunzip | jq '.tree.counts'
 ```
 
-Layers per diff: CIM items / OTA images / filesystem tree / ELF symbols / strings /
+Layers per diff: CIM items / OTA images / filesystem tree / archive members (tar) / ELF symbols / strings /
 scripts & configs / lens firmware (per-model, per-role hex regions).
 
 ## PRs Welcome

@@ -2,11 +2,11 @@
 
 > ⚠️ 本 README 较大, GitHub 网页可能截断渲染 — 完整数据请下载 [result.json.gz](result.json.gz)。
 
-> 生成时间: 2026-11-19T10:36:41 · CIM 日期: 2026-11-05 ➜ 2026-11-05 · 条目: 8 ➜ 4 · 源: `X2DII_100C_v1_4_15_7.cim` ➜ `X2DII_100C_v1_4_15_7.cim`
+> 生成时间: 2026-12-18T15:04:11 · CIM 日期: 2026-11-05 ➜ 2026-11-05 · 条目: 8 ➜ 4 · 源: `X2DII_100C_v1_4_15_7.cim` ➜ `X2DII_100C_v1_4_15_7.cim`
 
 ## Summary
 
-文件树 +59/-69/~800；CIM 条目 +0/-4/~1；OTA 镜像 ~7 变更 / 0 未变；符号 +29423/-3815 funcs, +9494/-9251 objs；新增字符串 11093 条。
+文件树 +59/-69/~800；归档成员 +4/-0/~33；CIM 条目 +0/-4/~1；OTA 镜像 ~7 变更 / 0 未变；符号 +29423/-3815 funcs, +9494/-9251 objs；新增字符串 11093 条。
 
 ## CIM Items
 
@@ -56,6 +56,3108 @@
 | `usr` | 0 | 0 | 0 | 15 | 0 |
 
 明细 1673 行超过 200 行上限, 已挪至 [Appendix](#appendix)。
+
+## Archives
+
+共 1 个变更 tar 归档已逐成员比对（内容 md5）, 成员 +4 / -0 / ~33 / =777。
+
+### `/etc/firmware/json_database.tar.gz`
+
+成员 810 → 814（仅常规文件, 按内容 md5 比对）。
+
+| Member | Status | Old Size | New Size | Δ |
+|---|---|---|---|---|
+| `XCD135/optical_data_content_c2.json` | ![ADDED](https://img.shields.io/badge/-ADDED-green) | — | 381 B | +381 B |
+| `XCD135V/blue_corner.json` | ![ADDED](https://img.shields.io/badge/-ADDED-green) | — | 962 B | +962 B |
+| `XCD135V/blue_corner_content_c0_t0.json` | ![ADDED](https://img.shields.io/badge/-ADDED-green) | — | 3.9 MB | +3.9 MB |
+| `XCD135V/blue_corner_content_c1_t0.json` | ![ADDED](https://img.shields.io/badge/-ADDED-green) | — | 4.7 MB | +4.7 MB |
+| `1601616_tmp/base_data.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 264 B | 264 B | +0 B |
+| `1601618_tmp/base_data.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 265 B | 266 B | +1 B |
+| `1601619_tmp/base_data.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 267 B | 267 B | +0 B |
+| `1601620_tmp/base_data.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 266 B | 266 B | +0 B |
+| `XCD120/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 14.7 KB | 14.6 KB | -74 B |
+| `XCD135/optical_data.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 1,017 B | 1.1 KB | +63 B |
+| `XCD135/pdaf_content_c0.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.4 KB | 11.3 KB | -74 B |
+| `XCD135/pdaf_content_c1.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.3 KB | 11.3 KB | -74 B |
+| `XCD135V/pdaf_content_c0.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.6 KB | 11.5 KB | -74 B |
+| `XCD135V/pdaf_content_c1.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.1 KB | 11.1 KB | -74 B |
+| `XCD20-35E/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 39.3 KB | 39.3 KB | -74 B |
+| `XCD21/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 8.6 KB | 8.5 KB | -74 B |
+| `XCD25V/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.6 KB | 11.5 KB | -74 B |
+| `XCD25VII/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.6 KB | 11.5 KB | -74 B |
+| `XCD28P/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 6.1 KB | 6.1 KB | -74 B |
+| `XCD30/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 9.7 KB | 9.6 KB | -74 B |
+| `XCD35-100E/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 6.6 KB | 6.5 KB | -74 B |
+| `XCD35-100E/relative_illumination_content_c0_t0.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 463.5 KB | 735.7 KB | +272.2 KB |
+| `XCD35-100E/relative_illumination_content_c0_t1.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 463.5 KB | 735.9 KB | +272.4 KB |
+| `XCD35-100E/relative_illumination_content_c0_t2.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 463.5 KB | 736.0 KB | +272.4 KB |
+| `XCD35-75/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 21.0 KB | 20.9 KB | -74 B |
+| `XCD38V/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.5 KB | 11.4 KB | -74 B |
+| `XCD45/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 13.0 KB | 12.9 KB | -74 B |
+| `XCD45P/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 7.4 KB | 7.4 KB | -74 B |
+| `XCD55V/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.3 KB | 11.2 KB | -74 B |
+| `XCD65/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 9.6 KB | 9.5 KB | -74 B |
+| `XCD65E/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 6.5 KB | 6.4 KB | -74 B |
+| `XCD75P/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 8.0 KB | 7.9 KB | -74 B |
+| `XCD80/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 15.6 KB | 15.6 KB | -74 B |
+| `XCD90/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 11.5 KB | 11.4 KB | -74 B |
+| `XCD90V/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 12.1 KB | 12.0 KB | -74 B |
+| `XCD90VII/pdaf_content.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 12.1 KB | 12.0 KB | -74 B |
+| `lens_config.json` | ![CHANGED](https://img.shields.io/badge/-CHANGED-yellow) | 55.2 KB | 55.2 KB | +1 B |
+
+> 其余 777 个成员未变。
+
+<details><summary>33 个变更文本成员的明细</summary>
+
+**`1601616_tmp/base_data.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `base_data.id` | `2019` | `2023` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!1601616_tmp/base_data.json
++++ b//etc/firmware/json_database.tar.gz!1601616_tmp/base_data.json
+@@ -2,7 +2,7 @@
+     "base_data": {
+         "data_set_version": 1,
+         "focal_length": 65000,
+-        "id": 2019,
++        "id": 2023,
+         "lens_make": "Hasselblad",
+         "lens_version": 2,
+         "mount_type": "X",
+````
+
+</details>
+
+**`1601618_tmp/base_data.json`**
+
+JSON 按值比对（与键序无关）: **2 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `base_data.focal_length` | `90000` | `135000` |
+| `base_data.id` | `2020` | `2024` |
+
+<details><summary>unified diff（13 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!1601618_tmp/base_data.json
++++ b//etc/firmware/json_database.tar.gz!1601618_tmp/base_data.json
+@@ -1,8 +1,8 @@
+ {
+     "base_data": {
+         "data_set_version": 1,
+-        "focal_length": 90000,
+-        "id": 2020,
++        "focal_length": 135000,
++        "id": 2024,
+         "lens_make": "Hasselblad",
+         "lens_version": 3,
+         "mount_type": "X",
+````
+
+</details>
+
+**`1601619_tmp/base_data.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `base_data.id` | `2020` | `2025` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!1601619_tmp/base_data.json
++++ b//etc/firmware/json_database.tar.gz!1601619_tmp/base_data.json
+@@ -2,7 +2,7 @@
+     "base_data": {
+         "data_set_version": 1,
+         "focal_length": 90000,
+-        "id": 2020,
++        "id": 2025,
+         "lens_make": "Hasselblad",
+         "lens_version": 3,
+         "mount_type": "X",
+````
+
+</details>
+
+**`1601620_tmp/base_data.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `base_data.id` | `2021` | `2026` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!1601620_tmp/base_data.json
++++ b//etc/firmware/json_database.tar.gz!1601620_tmp/base_data.json
+@@ -2,7 +2,7 @@
+     "base_data": {
+         "data_set_version": 1,
+         "focal_length": 25000,
+-        "id": 2021,
++        "id": 2026,
+         "lens_make": "Hasselblad",
+         "lens_version": 2,
+         "mount_type": "X",
+````
+
+</details>
+
+**`XCD120/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD120/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD120/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD135/optical_data.json`**
+
+JSON 按值比对（与键序无关）: **2 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `optical_data.total_conv_factor[2]` | — | `20` |
+| `optical_data.optical_data_files[2]` | — | `"optical_data_content_c2.json"` |
+
+<details><summary>unified diff（14 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD135/optical_data.json
++++ b//etc/firmware/json_database.tar.gz!XCD135/optical_data.json
+@@ -18,8 +18,9 @@
+         "- n(s)=a+b*s+c*s = distance from front nodal plane to sensor"
+      ],
+     "data_set_version"  : 0,
+-    "total_conv_factor": [0, 18],
++    "total_conv_factor": [0, 18, 20],
+     "optical_data_files": ["optical_data_content_c0.json",
+-                           "optical_data_content_c1.json"]
++                           "optical_data_content_c1.json",
++                           "optical_data_content_c2.json"]
+   }
+ }
+````
+
+</details>
+
+**`XCD135/pdaf_content_c0.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD135/pdaf_content_c0.json
++++ b//etc/firmware/json_database.tar.gz!XCD135/pdaf_content_c0.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD135/pdaf_content_c1.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD135/pdaf_content_c1.json
++++ b//etc/firmware/json_database.tar.gz!XCD135/pdaf_content_c1.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  2.75e1,
+````
+
+</details>
+
+**`XCD135V/pdaf_content_c0.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD135V/pdaf_content_c0.json
++++ b//etc/firmware/json_database.tar.gz!XCD135V/pdaf_content_c0.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type": "prime",
+     "maximum_image_height": 27.5,
+````
+
+</details>
+
+**`XCD135V/pdaf_content_c1.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD135V/pdaf_content_c1.json
++++ b//etc/firmware/json_database.tar.gz!XCD135V/pdaf_content_c1.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type": "prime",
+     "maximum_image_height": 27.5,
+````
+
+</details>
+
+**`XCD20-35E/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD20-35E/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD20-35E/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type": "zoom",
+     "maximum_image_height": 27.5,
+````
+
+</details>
+
+**`XCD21/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD21/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD21/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD25V/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD25V/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD25V/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD25VII/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD25VII/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD25VII/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD28P/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD28P/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD28P/pdaf_content.json
+@@ -14,7 +14,7 @@
+       " - Aperture stop is ALWAYS the zeroth element of STOPS",
+       " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+       "r_wide: exit pupil radius for wide-open aperture",
+-      "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++      "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+   ],
+   "type":  "prime",
+   "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD30/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD30/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD30/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "prime",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD35-100E/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+<details><summary>unified diff（11 行）</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD35-100E/pdaf_content.json
++++ b//etc/firmware/json_database.tar.gz!XCD35-100E/pdaf_content.json
+@@ -14,7 +14,7 @@
+         " - Aperture stop is ALWAYS the zeroth element of STOPS",
+         " - Total number of stops = stop_num = num_front_stop + num_back_stop + 1",
+         "r_wide: exit pupil radius for wide-open aperture",
+-        "p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"
++        "p, r, a, b, c, d, alpha, beta: param in vignetting model"
+     ],
+     "type":  "zoom",
+     "maximum_image_height":  27.5,
+````
+
+</details>
+
+**`XCD35-100E/relative_illumination_content_c0_t0.json`**
+
+JSON 按值比对（与键序无关）: **56557 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `aperture[7]` | `72` | `64` |
+| `aperture[8]` | `84` | `68` |
+| `aperture[9]` | — | `72` |
+| `aperture[10]` | — | `84` |
+| `aperture[11]` | — | `96` |
+| `relative_illumination_constants[0].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[0].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[0].relative_illumination[3]` | `0.01` | `0.0071` |
+| `relative_illumination_constants[0].relative_illumination[4]` | `0.02` | `0.0226` |
+| `relative_illumination_constants[0].relative_illumination[5]` | `0.04` | `0.0441` |
+| `relative_illumination_constants[0].relative_illumination[6]` | `0.07` | `0.0688` |
+| `relative_illumination_constants[0].relative_illumination[7]` | `0.1` | `0.0966` |
+| `relative_illumination_constants[0].relative_illumination[8]` | `0.13` | `0.1277` |
+| `relative_illumination_constants[0].relative_illumination[9]` | `0.16` | `0.1615` |
+| `relative_illumination_constants[0].relative_illumination[10]` | `0.2` | `0.1992` |
+| `relative_illumination_constants[0].relative_illumination[12]` | `0.28` | `0.2848` |
+| `relative_illumination_constants[0].relative_illumination[13]` | `0.33` | `0.3334` |
+| `relative_illumination_constants[0].relative_illumination[14]` | `0.39` | `0.3868` |
+| `relative_illumination_constants[0].relative_illumination[15]` | `0.44` | `0.4447` |
+| `relative_illumination_constants[0].relative_illumination[16]` | `0.52` | `0.5188` |
+| `relative_illumination_constants[0].relative_illumination[17]` | `0.63` | `0.6281` |
+| `relative_illumination_constants[0].relative_illumination[18]` | `0.77` | `0.768` |
+| `relative_illumination_constants[0].relative_illumination[19]` | `0.94` | `0.9406` |
+| `relative_illumination_constants[0].relative_illumination[20]` | `1.16` | `1.1586` |
+| `relative_illumination_constants[0].relative_illumination[21]` | `1.42` | `1.4197` |
+| `relative_illumination_constants[0].relative_illumination[22]` | `1.76` | `1.7586` |
+| `relative_illumination_constants[0].relative_illumination[23]` | `2.18` | `2.1847` |
+| `relative_illumination_constants[0].relative_illumination[24]` | `2.76` | `2.762` |
+| `relative_illumination_constants[0].relative_illumination[25]` | `3.48` | `3.4846` |
+| `relative_illumination_constants[0].relative_illumination[26]` | `4.5` | `4.5007` |
+| `relative_illumination_constants[0].relative_illumination[27]` | `5.83` | `5.8326` |
+| `relative_illumination_constants[0].relative_illumination[28]` | `7.85` | `7.8543` |
+| `relative_illumination_constants[1].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[1].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[1].relative_illumination[3]` | `0.01` | `0.0075` |
+| `relative_illumination_constants[1].relative_illumination[4]` | `0.02` | `0.0238` |
+| `relative_illumination_constants[1].relative_illumination[5]` | `0.04` | `0.045` |
+| `relative_illumination_constants[1].relative_illumination[7]` | `0.1` | `0.0977` |
+| `relative_illumination_constants[1].relative_illumination[8]` | `0.13` | `0.1292` |
+| `relative_illumination_constants[1].relative_illumination[9]` | `0.16` | `0.164` |
+| `relative_illumination_constants[1].relative_illumination[10]` | `0.2` | `0.2008` |
+| `relative_illumination_constants[1].relative_illumination[11]` | `0.24` | `0.2417` |
+| `relative_illumination_constants[1].relative_illumination[12]` | `0.29` | `0.2868` |
+| `relative_illumination_constants[1].relative_illumination[13]` | `0.34` | `0.3354` |
+| `relative_illumination_constants[1].relative_illumination[14]` | `0.39` | `0.3883` |
+| `relative_illumination_constants[1].relative_illumination[15]` | `0.45` | `0.4468` |
+| `relative_illumination_constants[1].relative_illumination[16]` | `0.52` | `0.5195` |
+| `relative_illumination_constants[1].relative_illumination[17]` | `0.63` | `0.6281` |
+| `relative_illumination_constants[1].relative_illumination[18]` | `0.77` | `0.7669` |
+| `relative_illumination_constants[1].relative_illumination[20]` | `1.16` | `1.157` |
+
+<details><summary>… 另 150 处</summary>
+
+| Path | Old | New |
+|---|---|---|
+| `relative_illumination_constants[1].relative_illumination[21]` | `1.42` | `1.4179` |
+| `relative_illumination_constants[1].relative_illumination[22]` | `1.75` | `1.754` |
+| `relative_illumination_constants[1].relative_illumination[23]` | `2.18` | `2.1801` |
+| `relative_illumination_constants[1].relative_illumination[24]` | `2.76` | `2.7553` |
+| `relative_illumination_constants[1].relative_illumination[25]` | `3.47` | `3.4746` |
+| `relative_illumination_constants[1].relative_illumination[26]` | `4.49` | `4.4916` |
+| `relative_illumination_constants[1].relative_illumination[27]` | `5.82` | `5.8211` |
+| `relative_illumination_constants[1].relative_illumination[28]` | `7.96` | `7.9584` |
+| `relative_illumination_constants[2].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[2].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[2].relative_illumination[3]` | `0.01` | `0.008` |
+| `relative_illumination_constants[2].relative_illumination[4]` | `0.02` | `0.0248` |
+| `relative_illumination_constants[2].relative_illumination[5]` | `0.05` | `0.0461` |
+| `relative_illumination_constants[2].relative_illumination[6]` | `0.07` | `0.0708` |
+| `relative_illumination_constants[2].relative_illumination[7]` | `0.1` | `0.0994` |
+| `relative_illumination_constants[2].relative_illumination[8]` | `0.13` | `0.1307` |
+| `relative_illumination_constants[2].relative_illumination[9]` | `0.16` | `0.1649` |
+| `relative_illumination_constants[2].relative_illumination[10]` | `0.2` | `0.2026` |
+| `relative_illumination_constants[2].relative_illumination[11]` | `0.24` | `0.2436` |
+| `relative_illumination_constants[2].relative_illumination[12]` | `0.29` | `0.2883` |
+| `relative_illumination_constants[2].relative_illumination[13]` | `0.34` | `0.3374` |
+| `relative_illumination_constants[2].relative_illumination[14]` | `0.39` | `0.3906` |
+| `relative_illumination_constants[2].relative_illumination[15]` | `0.45` | `0.4482` |
+| `relative_illumination_constants[2].relative_illumination[16]` | `0.52` | `0.5196` |
+| `relative_illumination_constants[2].relative_illumination[17]` | `0.63` | `0.6278` |
+| `relative_illumination_constants[2].relative_illumination[18]` | `0.77` | `0.7664` |
+| `relative_illumination_constants[2].relative_illumination[19]` | `0.94` | `0.9395` |
+| `relative_illumination_constants[2].relative_illumination[20]` | `1.15` | `1.1515` |
+| `relative_illumination_constants[2].relative_illumination[21]` | `1.41` | `1.4146` |
+| `relative_illumination_constants[2].relative_illumination[22]` | `1.75` | `1.7501` |
+| `relative_illumination_constants[2].relative_illumination[23]` | `2.18` | `2.1788` |
+| `relative_illumination_constants[2].relative_illumination[24]` | `2.73` | `2.7339` |
+| `relative_illumination_constants[2].relative_illumination[25]` | `3.47` | `3.4683` |
+| `relative_illumination_constants[2].relative_illumination[26]` | `4.48` | `4.4829` |
+| `relative_illumination_constants[2].relative_illumination[27]` | `5.81` | `5.8065` |
+| `relative_illumination_constants[2].relative_illumination[28]` | `7.97` | `7.9652` |
+| `relative_illumination_constants[3].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[3].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[3].relative_illumination[3]` | `0.01` | `0.0085` |
+| `relative_illumination_constants[3].relative_illumination[4]` | `0.03` | `0.0254` |
+| `relative_illumination_constants[3].relative_illumination[5]` | `0.05` | `0.0472` |
+| `relative_illumination_constants[3].relative_illumination[6]` | `0.07` | `0.0724` |
+| `relative_illumination_constants[3].relative_illumination[7]` | `0.1` | `0.1007` |
+| `relative_illumination_constants[3].relative_illumination[8]` | `0.13` | `0.1318` |
+| `relative_illumination_constants[3].relative_illumination[9]` | `0.17` | `0.1664` |
+| `relative_illumination_constants[3].relative_illumination[10]` | `0.2` | `0.2042` |
+| `relative_illumination_constants[3].relative_illumination[11]` | `0.25` | `0.2459` |
+| `relative_illumination_constants[3].relative_illumination[12]` | `0.29` | `0.2901` |
+| `relative_illumination_constants[3].relative_illumination[13]` | `0.34` | `0.3391` |
+| `relative_illumination_constants[3].relative_illumination[14]` | `0.39` | `0.3929` |
+| `relative_illumination_constants[3].relative_illumination[15]` | `0.45` | `0.4507` |
+| `relative_illumination_constants[3].relative_illumination[16]` | `0.52` | `0.5205` |
+| `relative_illumination_constants[3].relative_illumination[17]` | `0.63` | `0.6279` |
+| `relative_illumination_constants[3].relative_illumination[18]` | `0.77` | `0.7664` |
+| `relative_illumination_constants[3].relative_illumination[19]` | `0.94` | `0.9362` |
+| `relative_illumination_constants[3].relative_illumination[20]` | `1.15` | `1.1491` |
+| `relative_illumination_constants[3].relative_illumination[21]` | `1.41` | `1.4117` |
+| `relative_illumination_constants[3].relative_illumination[22]` | `1.75` | `1.7475` |
+| `relative_illumination_constants[3].relative_illumination[23]` | `2.18` | `2.1755` |
+| `relative_illumination_constants[3].relative_illumination[24]` | `2.73` | `2.7265` |
+| `relative_illumination_constants[3].relative_illumination[25]` | `3.46` | `3.4611` |
+| `relative_illumination_constants[3].relative_illumination[26]` | `4.48` | `4.4759` |
+| `relative_illumination_constants[3].relative_illumination[27]` | `5.84` | `5.8399` |
+| `relative_illumination_constants[3].relative_illumination[28]` | `8.0` | `7.9953` |
+| `relative_illumination_constants[4].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[4].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[4].relative_illumination[3]` | `0.01` | `0.0091` |
+| `relative_illumination_constants[4].relative_illumination[4]` | `0.03` | `0.0262` |
+| `relative_illumination_constants[4].relative_illumination[5]` | `0.05` | `0.0484` |
+| `relative_illumination_constants[4].relative_illumination[6]` | `0.07` | `0.0739` |
+| `relative_illumination_constants[4].relative_illumination[7]` | `0.1` | `0.1021` |
+| `relative_illumination_constants[4].relative_illumination[8]` | `0.13` | `0.1334` |
+| `relative_illumination_constants[4].relative_illumination[9]` | `0.17` | `0.1682` |
+| `relative_illumination_constants[4].relative_illumination[10]` | `0.21` | `0.2063` |
+| `relative_illumination_constants[4].relative_illumination[11]` | `0.25` | `0.2473` |
+| `relative_illumination_constants[4].relative_illumination[12]` | `0.29` | `0.2922` |
+| `relative_illumination_constants[4].relative_illumination[13]` | `0.34` | `0.3414` |
+| `relative_illumination_constants[4].relative_illumination[14]` | `0.39` | `0.3948` |
+| `relative_illumination_constants[4].relative_illumination[15]` | `0.45` | `0.4528` |
+| `relative_illumination_constants[4].relative_illumination[16]` | `0.52` | `0.5224` |
+| `relative_illumination_constants[4].relative_illumination[17]` | `0.63` | `0.6277` |
+| `relative_illumination_constants[4].relative_illumination[18]` | `0.76` | `0.7643` |
+| `relative_illumination_constants[4].relative_illumination[19]` | `0.93` | `0.9344` |
+| `relative_illumination_constants[4].relative_illumination[20]` | `1.15` | `1.1462` |
+| `relative_illumination_constants[4].relative_illumination[21]` | `1.41` | `1.4086` |
+| `relative_illumination_constants[4].relative_illumination[22]` | `1.75` | `1.7455` |
+| `relative_illumination_constants[4].relative_illumination[23]` | `2.16` | `2.1626` |
+| `relative_illumination_constants[4].relative_illumination[24]` | `2.72` | `2.7183` |
+| `relative_illumination_constants[4].relative_illumination[25]` | `3.46` | `3.459` |
+| `relative_illumination_constants[4].relative_illumination[26]` | `4.47` | `4.4682` |
+| `relative_illumination_constants[4].relative_illumination[27]` | `5.83` | `5.8317` |
+| `relative_illumination_constants[4].relative_illumination[28]` | `8.13` | `8.1268` |
+| `relative_illumination_constants[5].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[5].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[5].relative_illumination[3]` | `0.01` | `0.0097` |
+| `relative_illumination_constants[5].relative_illumination[4]` | `0.03` | `0.0276` |
+| `relative_illumination_constants[5].relative_illumination[5]` | `0.05` | `0.0496` |
+| `relative_illumination_constants[5].relative_illumination[6]` | `0.08` | `0.075` |
+| `relative_illumination_constants[5].relative_illumination[7]` | `0.1` | `0.1032` |
+| `relative_illumination_constants[5].relative_illumination[8]` | `0.13` | `0.1347` |
+| `relative_illumination_constants[5].relative_illumination[9]` | `0.17` | `0.1699` |
+| `relative_illumination_constants[5].relative_illumination[10]` | `0.21` | `0.2076` |
+| `relative_illumination_constants[5].relative_illumination[11]` | `0.25` | `0.2492` |
+| `relative_illumination_constants[5].relative_illumination[12]` | `0.29` | `0.2943` |
+| `relative_illumination_constants[5].relative_illumination[13]` | `0.34` | `0.3439` |
+| `relative_illumination_constants[5].relative_illumination[14]` | `0.4` | `0.3967` |
+| `relative_illumination_constants[5].relative_illumination[15]` | `0.46` | `0.4556` |
+| `relative_illumination_constants[5].relative_illumination[16]` | `0.52` | `0.5238` |
+| `relative_illumination_constants[5].relative_illumination[17]` | `0.63` | `0.6269` |
+| `relative_illumination_constants[5].relative_illumination[18]` | `0.76` | `0.7634` |
+| `relative_illumination_constants[5].relative_illumination[19]` | `0.93` | `0.9338` |
+| `relative_illumination_constants[5].relative_illumination[20]` | `1.14` | `1.1442` |
+| `relative_illumination_constants[5].relative_illumination[21]` | `1.41` | `1.4073` |
+| `relative_illumination_constants[5].relative_illumination[22]` | `1.74` | `1.7431` |
+| `relative_illumination_constants[5].relative_illumination[23]` | `2.16` | `2.1572` |
+| `relative_illumination_constants[5].relative_illumination[24]` | `2.71` | `2.7137` |
+| `relative_illumination_constants[5].relative_illumination[25]` | `3.45` | `3.4545` |
+| `relative_illumination_constants[5].relative_illumination[26]` | `4.42` | `4.4247` |
+| `relative_illumination_constants[5].relative_illumination[27]` | `5.84` | `5.8403` |
+| `relative_illumination_constants[5].relative_illumination[28]` | `8.16` | `8.1621` |
+| `relative_illumination_constants[6].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[6].relative_illumination[2]` | `0.0` | `0.0026` |
+| `relative_illumination_constants[6].relative_illumination[3]` | `0.01` | `0.0105` |
+| `relative_illumination_constants[6].relative_illumination[4]` | `0.03` | `0.0282` |
+| `relative_illumination_constants[6].relative_illumination[5]` | `0.05` | `0.0506` |
+| `relative_illumination_constants[6].relative_illumination[6]` | `0.08` | `0.0762` |
+| `relative_illumination_constants[6].relative_illumination[7]` | `0.1` | `0.105` |
+| `relative_illumination_constants[6].relative_illumination[8]` | `0.14` | `0.1363` |
+| `relative_illumination_constants[6].relative_illumination[9]` | `0.17` | `0.1709` |
+| `relative_illumination_constants[6].relative_illumination[10]` | `0.21` | `0.2089` |
+| `relative_illumination_constants[6].relative_illumination[11]` | `0.25` | `0.2506` |
+| `relative_illumination_constants[6].relative_illumination[12]` | `0.3` | `0.2963` |
+| `relative_illumination_constants[6].relative_illumination[13]` | `0.35` | `0.3455` |
+| `relative_illumination_constants[6].relative_illumination[14]` | `0.4` | `0.399` |
+| `relative_illumination_constants[6].relative_illumination[15]` | `0.46` | `0.4586` |
+| `relative_illumination_constants[6].relative_illumination[16]` | `0.52` | `0.5241` |
+| `relative_illumination_constants[6].relative_illumination[17]` | `0.63` | `0.6272` |
+| `relative_illumination_constants[6].relative_illumination[18]` | `0.76` | `0.7628` |
+| `relative_illumination_constants[6].relative_illumination[19]` | `0.93` | `0.9316` |
+| `relative_illumination_constants[6].relative_illumination[20]` | `1.14` | `1.1422` |
+| `relative_illumination_constants[6].relative_illumination[21]` | `1.41` | `1.4066` |
+| `relative_illumination_constants[6].relative_illumination[22]` | `1.73` | `1.7331` |
+| `relative_illumination_constants[6].relative_illumination[23]` | `2.15` | `2.1537` |
+| `relative_illumination_constants[6].relative_illumination[24]` | `2.71` | `2.7089` |
+| `relative_illumination_constants[6].relative_illumination[25]` | `3.45` | `3.4467` |
+| `relative_illumination_constants[6].relative_illumination[26]` | `4.42` | `4.4183` |
+| `relative_illumination_constants[6].relative_illumination[27]` | `5.91` | `5.908` |
+| `relative_illumination_constants[6].relative_illumination[28]` | `8.22` | `8.2168` |
+| `relative_illumination_constants[7].relative_illumination[1]` | `0.0` | `0.0006` |
+| `relative_illumination_constants[7].relative_illumination[2]` | `0.0` | `0.0026` |
+
+</details>
+> 仅保留前 200 处（共 56557 处）。
+
+<details><summary>unified diff（14191 行（截断））</summary>
+
+````diff
+--- a//etc/firmware/json_database.tar.gz!XCD35-100E/relative_illumination_content_c0_t0.json
++++ b//etc/firmware/json_database.tar.gz!XCD35-100E/relative_illumination_content_c0_t0.json
+@@ -7,6086 +7,8111 @@
+           "focus_segment: segment 0..14",
+           "image_height: image height (mm) for relative"
+     ],
+-    "zoom_segment": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
++    "zoom_segment": [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ],
+     "focal_length": [35, 38, 40, 42, 45, 50, 55, 60, 65, 70, 75, 80, 85, 90, 100],
+-    "aperture": [36, 40, 44, 48, 52, 56, 60, 72, 84],
+-    "focus_segment": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14],
+-    "image_height": [0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28],
++    "aperture": [ 36, 40, 44, 48, 52, 56, 60, 64, 68, 72, 84, 96 ],
++    "focus_segment": [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14 ],
++    "image_height": [ 0, 1, 2, 3, 4, 5, 6, 7, 8, 9, 10, 11, 12, 13, 14, 15, 16, 17, 18, 19, 20, 21, 22, 23, 24, 25, 26, 27, 28 ],
+     "relative_illumination_constants": [
+         {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.070,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.390,0.440,0.520,0.630,0.770,0.940,1.160,1.420,1.760,2.180,2.760,3.480,4.500,5.830,7.850]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.390,0.450,0.520,0.630,0.770,0.940,1.160,1.420,1.750,2.180,2.760,3.470,4.490,5.820,7.960]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.390,0.450,0.520,0.630,0.770,0.940,1.150,1.410,1.750,2.180,2.730,3.470,4.480,5.810,7.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.130,0.170,0.200,0.250,0.290,0.340,0.390,0.450,0.520,0.630,0.770,0.940,1.150,1.410,1.750,2.180,2.730,3.460,4.480,5.840,8.000]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.290,0.340,0.390,0.450,0.520,0.630,0.760,0.930,1.150,1.410,1.750,2.160,2.720,3.460,4.470,5.830,8.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.080,0.100,0.130,0.170,0.210,0.250,0.290,0.340,0.400,0.460,0.520,0.630,0.760,0.930,1.140,1.410,1.740,2.160,2.710,3.450,4.420,5.840,8.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.080,0.100,0.140,0.170,0.210,0.250,0.300,0.350,0.400,0.460,0.520,0.630,0.760,0.930,1.140,1.410,1.730,2.150,2.710,3.450,4.420,5.910,8.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.250,0.300,0.350,0.400,0.460,0.530,0.630,0.760,0.930,1.140,1.400,1.730,2.150,2.700,3.440,4.410,5.920,8.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.250,0.300,0.350,0.400,0.460,0.530,0.630,0.760,0.930,1.140,1.400,1.730,2.150,2.700,3.440,4.410,5.940,8.310]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.050,0.080,0.110,0.140,0.180,0.210,0.260,0.300,0.350,0.410,0.460,0.530,0.630,0.760,0.930,1.140,1.400,1.720,2.140,2.700,3.410,4.440,5.980,8.370]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.060,0.080,0.110,0.140,0.180,0.220,0.260,0.300,0.350,0.410,0.470,0.530,0.630,0.760,0.930,1.130,1.400,1.720,2.150,2.690,3.410,4.440,6.050,8.460]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.060,0.080,0.110,0.140,0.180,0.220,0.260,0.310,0.350,0.410,0.470,0.530,0.630,0.760,0.930,1.130,1.390,1.720,2.140,2.680,3.410,4.460,6.080,8.610]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.030,0.060,0.080,0.110,0.150,0.180,0.220,0.260,0.310,0.360,0.410,0.470,0.540,0.630,0.760,0.930,1.130,1.390,1.720,2.140,2.670,3.400,4.500,6.130,8.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.020,0.040,0.060,0.090,0.110,0.150,0.180,0.220,0.260,0.310,0.360,0.410,0.470,0.540,0.630,0.760,0.920,1.130,1.390,1.710,2.140,2.670,3.410,4.510,6.150,8.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.270,0.310,0.360,0.420,0.480,0.540,0.630,0.760,0.920,1.130,1.390,1.710,2.120,2.660,3.410,4.530,6.180,9.000]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.060,0.080,0.110,0.150,0.190,0.230,0.280,0.340,0.390,0.460,0.550,0.670,0.840,1.040,1.300,1.630,2.050,2.620,3.370,4.450,6.050]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.060,0.080,0.110,0.150,0.190,0.230,0.280,0.340,0.400,0.460,0.550,0.670,0.840,1.040,1.290,1.620,2.050,2.600,3.360,4.440,6.050]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.080,0.120,0.150,0.190,0.240,0.290,0.340,0.400,0.460,0.550,0.670,0.830,1.040,1.290,1.620,2.040,2.590,3.350,4.430,6.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.080,0.120,0.150,0.190,0.240,0.290,0.340,0.400,0.460,0.550,0.670,0.830,1.040,1.290,1.610,2.040,2.580,3.340,4.420,6.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.120,0.150,0.190,0.240,0.290,0.340,0.400,0.470,0.550,0.670,0.830,1.040,1.290,1.610,2.030,2.580,3.330,4.430,6.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.120,0.160,0.200,0.240,0.290,0.340,0.400,0.470,0.550,0.670,0.830,1.040,1.290,1.610,2.030,2.570,3.330,4.470,6.270]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.120,0.160,0.200,0.240,0.290,0.350,0.410,0.470,0.550,0.670,0.830,1.030,1.290,1.610,2.030,2.570,3.320,4.470,6.310]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.120,0.160,0.200,0.240,0.290,0.350,0.410,0.470,0.550,0.670,0.830,1.030,1.280,1.610,2.020,2.570,3.330,4.500,6.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.120,0.160,0.200,0.250,0.300,0.350,0.410,0.480,0.550,0.670,0.830,1.030,1.280,1.600,2.020,2.570,3.340,4.540,6.470]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.120,0.160,0.200,0.250,0.300,0.350,0.410,0.480,0.550,0.670,0.830,1.030,1.280,1.600,2.020,2.560,3.350,4.560,6.460]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.130,0.160,0.200,0.250,0.300,0.350,0.410,0.480,0.560,0.670,0.830,1.030,1.280,1.590,2.010,2.560,3.360,4.560,6.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.090,0.130,0.160,0.210,0.250,0.300,0.360,0.420,0.480,0.560,0.670,0.830,1.020,1.280,1.590,2.000,2.550,3.360,4.610,6.640]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.070,0.090,0.130,0.170,0.210,0.250,0.300,0.360,0.420,0.480,0.560,0.670,0.830,1.030,1.270,1.590,2.000,2.550,3.360,4.630,6.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.360,0.420,0.490,0.560,0.670,0.830,1.020,1.270,1.590,2.000,2.550,3.380,4.670,6.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.070,0.100,0.130,0.170,0.210,0.260,0.310,0.360,0.420,0.490,0.560,0.670,0.830,1.020,1.270,1.590,2.000,2.560,3.410,4.730,6.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.250,0.300,0.360,0.430,0.500,0.620,0.770,0.970,1.230,1.560,2.000,2.580,3.390,4.600]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.250,0.300,0.360,0.430,0.500,0.620,0.770,0.970,1.230,1.560,1.990,2.580,3.390,4.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.250,0.310,0.370,0.430,0.510,0.620,0.770,0.970,1.230,1.560,1.990,2.580,3.380,4.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.210,0.250,0.310,0.370,0.430,0.510,0.620,0.770,0.970,1.220,1.550,1.980,2.560,3.380,4.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.130,0.160,0.210,0.260,0.310,0.370,0.440,0.510,0.620,0.770,0.970,1.220,1.550,1.980,2.550,3.400,4.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.130,0.160,0.210,0.260,0.310,0.370,0.440,0.510,0.620,0.770,0.970,1.220,1.550,1.970,2.550,3.420,4.760]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.310,0.370,0.440,0.520,0.620,0.770,0.970,1.220,1.540,1.970,2.540,3.400,4.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.320,0.380,0.440,0.520,0.620,0.770,0.970,1.220,1.540,1.970,2.550,3.430,4.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.320,0.380,0.450,0.520,0.620,0.770,0.960,1.220,1.540,1.970,2.560,3.450,4.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.320,0.380,0.450,0.520,0.620,0.770,0.960,1.220,1.540,1.960,2.560,3.490,4.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.100,0.130,0.170,0.220,0.270,0.320,0.380,0.450,0.530,0.620,0.770,0.960,1.210,1.540,1.960,2.580,3.500,5.010]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.100,0.130,0.170,0.220,0.270,0.320,0.380,0.450,0.530,0.620,0.770,0.960,1.210,1.540,1.960,2.590,3.530,5.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.100,0.130,0.170,0.220,0.270,0.320,0.390,0.450,0.530,0.620,0.770,0.960,1.210,1.540,1.960,2.590,3.580,5.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.100,0.140,0.170,0.220,0.270,0.330,0.390,0.460,0.530,0.620,0.770,0.960,1.210,1.530,1.960,2.610,3.610,5.270]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.100,0.140,0.180,0.220,0.270,0.330,0.390,0.460,0.530,0.630,0.770,0.960,1.210,1.530,1.970,2.620,3.670,5.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.180,0.230,0.280,0.340,0.410,0.490,0.590,0.740,0.940,1.200,1.550,2.020,2.650,3.600]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.230,0.290,0.350,0.410,0.490,0.590,0.740,0.940,1.200,1.550,2.020,2.640,3.610]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.230,0.290,0.350,0.420,0.490,0.590,0.740,0.940,1.200,1.550,2.020,2.640,3.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.240,0.290,0.350,0.420,0.500,0.590,0.740,0.940,1.200,1.550,2.000,2.640,3.670]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.240,0.290,0.350,0.420,0.500,0.590,0.740,0.940,1.200,1.550,2.000,2.660,3.700]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.240,0.290,0.350,0.420,0.500,0.590,0.740,0.940,1.200,1.540,1.990,2.670,3.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.240,0.290,0.360,0.420,0.500,0.590,0.740,0.940,1.200,1.540,1.990,2.690,3.750]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.240,0.300,0.360,0.430,0.500,0.600,0.740,0.940,1.200,1.530,1.990,2.710,3.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.190,0.240,0.300,0.360,0.430,0.510,0.600,0.740,0.940,1.190,1.530,2.010,2.710,3.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.150,0.200,0.240,0.300,0.360,0.430,0.510,0.600,0.740,0.930,1.190,1.530,2.010,2.740,3.910]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.160,0.200,0.250,0.300,0.360,0.430,0.510,0.600,0.740,0.930,1.190,1.530,2.020,2.760,3.960]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.160,0.200,0.250,0.300,0.370,0.440,0.510,0.600,0.740,0.930,1.190,1.530,2.030,2.790,4.040]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.160,0.200,0.250,0.300,0.370,0.440,0.520,0.600,0.740,0.930,1.190,1.530,2.040,2.820,4.090]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.160,0.200,0.250,0.310,0.370,0.440,0.520,0.610,0.740,0.930,1.190,1.530,2.060,2.860,4.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.160,0.200,0.250,0.310,0.370,0.440,0.520,0.610,0.740,0.930,1.190,1.540,2.070,2.890,4.240]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.230,0.280,0.340,0.410,0.490,0.580,0.730,0.940,1.220,1.590,2.100,2.850]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.230,0.280,0.340,0.410,0.490,0.580,0.730,0.940,1.220,1.590,2.100,2.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.130,0.160,0.190,0.230,0.280,0.340,0.410,0.490,0.580,0.730,0.940,1.220,1.590,2.100,2.890]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.230,0.280,0.340,0.410,0.490,0.580,0.730,0.940,1.210,1.580,2.100,2.910]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.230,0.280,0.350,0.420,0.500,0.590,0.730,0.940,1.210,1.580,2.120,2.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.230,0.290,0.350,0.420,0.500,0.590,0.730,0.930,1.210,1.580,2.120,2.980]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.230,0.290,0.350,0.420,0.500,0.590,0.730,0.940,1.210,1.580,2.150,3.030]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.240,0.290,0.350,0.420,0.500,0.590,0.730,0.930,1.210,1.580,2.160,3.060]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.240,0.290,0.350,0.420,0.500,0.600,0.730,0.940,1.210,1.590,2.170,3.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.240,0.290,0.350,0.430,0.510,0.600,0.730,0.940,1.210,1.600,2.190,3.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.240,0.290,0.360,0.430,0.510,0.600,0.730,0.930,1.210,1.600,2.210,3.200]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.240,0.290,0.360,0.430,0.510,0.600,0.730,0.930,1.210,1.620,2.240,3.240]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.200,0.240,0.300,0.360,0.430,0.510,0.610,0.740,0.930,1.210,1.630,2.270,3.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.200,0.240,0.300,0.360,0.430,0.520,0.610,0.740,0.930,1.210,1.650,2.310,3.370]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.200,0.240,0.300,0.360,0.440,0.520,0.610,0.740,0.930,1.220,1.660,2.340,3.450]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.280,0.340,0.410,0.490,0.590,0.740,0.960,1.270,1.680,2.300]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.240,0.280,0.340,0.410,0.500,0.590,0.740,0.960,1.260,1.680,2.310]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.130,0.160,0.180,0.210,0.240,0.280,0.350,0.420,0.500,0.600,0.740,0.970,1.260,1.680,2.340]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.350,0.420,0.500,0.600,0.740,0.960,1.260,1.690,2.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.350,0.420,0.500,0.600,0.740,0.960,1.260,1.700,2.390]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.350,0.420,0.510,0.600,0.740,0.960,1.260,1.710,2.420]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.350,0.420,0.510,0.600,0.740,0.960,1.260,1.720,2.460]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.350,0.430,0.510,0.610,0.740,0.960,1.260,1.740,2.500]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.360,0.430,0.510,0.610,0.740,0.960,1.270,1.760,2.550]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.290,0.360,0.430,0.510,0.610,0.750,0.960,1.280,1.780,2.590]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.430,0.520,0.620,0.740,0.960,1.290,1.810,2.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.430,0.520,0.620,0.750,0.960,1.300,1.840,2.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.440,0.520,0.620,0.750,0.960,1.320,1.860,2.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.210,0.250,0.300,0.360,0.440,0.520,0.620,0.750,0.970,1.330,1.890,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.210,0.250,0.300,0.370,0.440,0.530,0.630,0.750,0.980,1.350,1.920,2.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.260,0.300,0.350,0.430,0.510,0.610,0.770,1.010,1.360,1.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.430,0.510,0.620,0.770,1.010,1.360,1.890]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.210,0.230,0.260,0.300,0.360,0.430,0.520,0.620,0.770,1.010,1.350,1.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.130,0.160,0.180,0.210,0.230,0.260,0.300,0.360,0.430,0.520,0.620,0.770,1.010,1.360,1.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.300,0.360,0.430,0.520,0.620,0.770,1.010,1.370,1.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.230,0.270,0.300,0.360,0.440,0.520,0.630,0.770,1.010,1.390,1.990]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.360,0.440,0.530,0.630,0.770,1.010,1.400,2.040]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.370,0.440,0.530,0.630,0.780,1.020,1.420,2.060]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.370,0.440,0.530,0.630,0.780,1.020,1.440,2.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.370,0.440,0.530,0.640,0.780,1.030,1.460,2.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.370,0.450,0.540,0.640,0.780,1.050,1.480,2.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.370,0.450,0.540,0.640,0.780,1.060,1.510,2.230]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.370,0.450,0.540,0.650,0.780,1.070,1.540,2.280]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.380,0.450,0.540,0.650,0.790,1.090,1.560,2.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.550,0.650,0.800,1.100,1.590,2.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.260,0.300,0.330,0.370,0.410,0.460,0.520,0.630,0.760,1.040]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.260,0.300,0.330,0.370,0.410,0.460,0.530,0.630,0.760,1.060]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.210,0.230,0.260,0.300,0.330,0.370,0.420,0.460,0.530,0.630,0.760,1.080]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.130,0.160,0.180,0.210,0.230,0.260,0.300,0.330,0.370,0.420,0.460,0.530,0.630,0.780,1.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.300,0.330,0.370,0.420,0.460,0.530,0.640,0.790,1.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.230,0.270,0.300,0.340,0.380,0.420,0.470,0.530,0.640,0.810,1.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.540,0.640,0.830,1.170]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.540,0.650,0.850,1.200]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.540,0.660,0.870,1.230]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.540,0.680,0.890,1.260]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.550,0.690,0.910,1.290]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.430,0.470,0.550,0.710,0.930,1.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.430,0.480,0.560,0.720,0.960,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.340,0.380,0.430,0.480,0.570,0.740,0.980,1.390]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.340,0.380,0.430,0.480,0.570,0.750,1.010,1.440]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.260,0.300,0.330,0.370,0.410,0.460,0.510,0.570,0.630,0.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.200,0.230,0.260,0.300,0.330,0.370,0.410,0.460,0.510,0.570,0.630,0.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.110,0.130,0.160,0.180,0.210,0.230,0.260,0.300,0.330,0.370,0.420,0.460,0.510,0.570,0.640,0.760]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.130,0.160,0.180,0.210,0.230,0.260,0.300,0.330,0.370,0.420,0.460,0.520,0.570,0.640,0.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.230,0.270,0.300,0.330,0.370,0.420,0.470,0.520,0.580,0.640,0.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.230,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.580,0.640,0.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.580,0.650,0.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.580,0.650,0.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.580,0.670,0.890]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.580,0.680,0.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.530,0.590,0.690,0.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.430,0.470,0.530,0.590,0.710,0.980]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.300,0.340,0.380,0.430,0.480,0.530,0.590,0.730,1.020]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.240,0.270,0.310,0.340,0.380,0.430,0.480,0.530,0.590,0.750,1.050]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.340,0.380,0.430,0.480,0.530,0.590,0.770,1.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.180,0.220,0.250,0.300,0.340,0.390,0.440,0.500,0.580,0.690,0.830,0.990,1.180,1.420,1.710,2.080,2.520,3.090,3.820,4.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.020,0.050,0.070,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.340,0.390,0.440,0.500,0.580,0.690,0.830,0.990,1.180,1.420,1.700,2.070,2.520,3.080,3.810,4.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.350,0.390,0.450,0.500,0.580,0.690,0.830,0.980,1.180,1.420,1.700,2.060,2.510,3.070,3.800,4.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.120,0.150,0.190,0.220,0.260,0.300,0.350,0.400,0.450,0.510,0.580,0.690,0.820,0.980,1.180,1.410,1.700,2.050,2.490,3.070,3.780,4.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.120,0.160,0.190,0.220,0.260,0.300,0.350,0.400,0.450,0.510,0.590,0.690,0.820,0.980,1.170,1.410,1.690,2.050,2.490,3.060,3.770,4.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.260,0.310,0.350,0.400,0.450,0.510,0.590,0.690,0.820,0.980,1.170,1.400,1.690,2.040,2.480,3.050,3.760,4.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.310,0.350,0.400,0.460,0.510,0.590,0.690,0.820,0.980,1.170,1.400,1.690,2.040,2.470,3.030,3.760,4.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.010,0.030,0.050,0.080,0.100,0.130,0.160,0.190,0.230,0.270,0.310,0.360,0.410,0.460,0.520,0.590,0.690,0.820,0.980,1.170,1.400,1.680,2.040,2.470,3.020,3.750,4.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.230,0.270,0.310,0.360,0.410,0.460,0.520,0.590,0.690,0.820,0.970,1.170,1.390,1.670,2.030,2.460,3.010,3.730,4.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.020,0.030,0.060,0.080,0.100,0.130,0.160,0.200,0.230,0.270,0.310,0.360,0.410,0.460,0.520,0.590,0.690,0.820,0.970,1.160,1.390,1.670,2.020,2.460,3.000,3.750,4.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.020,0.040,0.060,0.080,0.110,0.130,0.170,0.200,0.230,0.270,0.320,0.360,0.410,0.470,0.520,0.590,0.690,0.820,0.970,1.160,1.390,1.670,2.010,2.450,3.010,3.740,4.760]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.320,0.360,0.410,0.470,0.530,0.590,0.690,0.820,0.970,1.160,1.380,1.670,2.010,2.450,3.000,3.740,4.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.320,0.370,0.420,0.470,0.530,0.590,0.690,0.820,0.970,1.160,1.380,1.670,2.000,2.430,3.000,3.750,4.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.020,0.040,0.060,0.090,0.110,0.140,0.170,0.200,0.240,0.280,0.320,0.370,0.420,0.470,0.530,0.600,0.690,0.810,0.970,1.160,1.380,1.660,2.000,2.430,3.000,3.780,4.830]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.010,0.020,0.040,0.060,0.090,0.110,0.140,0.170,0.210,0.240,0.280,0.320,0.370,0.420,0.470,0.530,0.600,0.690,0.810,0.970,1.150,1.380,1.660,2.000,2.420,3.020,3.780,4.890]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.160,0.190,0.230,0.280,0.330,0.380,0.440,0.500,0.590,0.710,0.860,1.040,1.260,1.530,1.870,2.290,2.850,3.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.160,0.190,0.240,0.280,0.330,0.380,0.440,0.510,0.590,0.710,0.850,1.030,1.250,1.530,1.860,2.290,2.840,3.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.160,0.200,0.240,0.280,0.330,0.390,0.440,0.510,0.590,0.710,0.850,1.030,1.250,1.520,1.860,2.290,2.830,3.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.160,0.200,0.240,0.280,0.330,0.390,0.450,0.510,0.590,0.710,0.850,1.030,1.250,1.520,1.850,2.280,2.820,3.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.070,0.090,0.130,0.160,0.200,0.240,0.290,0.340,0.390,0.450,0.510,0.590,0.710,0.850,1.030,1.250,1.510,1.850,2.270,2.810,3.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.390,0.450,0.520,0.590,0.710,0.850,1.020,1.250,1.510,1.850,2.260,2.810,3.540]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.390,0.450,0.520,0.590,0.710,0.850,1.020,1.240,1.510,1.840,2.250,2.800,3.550]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.170,0.200,0.250,0.290,0.340,0.400,0.460,0.520,0.600,0.710,0.850,1.020,1.240,1.500,1.840,2.250,2.800,3.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.290,0.340,0.400,0.460,0.520,0.600,0.710,0.850,1.020,1.230,1.500,1.830,2.240,2.800,3.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.400,0.460,0.520,0.600,0.710,0.850,1.020,1.230,1.500,1.820,2.250,2.790,3.600]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.400,0.460,0.530,0.600,0.710,0.850,1.020,1.230,1.500,1.820,2.240,2.800,3.610]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.070,0.100,0.140,0.170,0.210,0.250,0.300,0.350,0.400,0.460,0.530,0.600,0.710,0.840,1.020,1.230,1.490,1.820,2.240,2.810,3.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.100,0.140,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.530,0.600,0.710,0.840,1.020,1.230,1.490,1.810,2.230,2.810,3.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.260,0.300,0.350,0.410,0.470,0.530,0.610,0.710,0.840,1.020,1.220,1.490,1.810,2.230,2.820,3.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.110,0.140,0.180,0.210,0.260,0.300,0.360,0.410,0.470,0.540,0.610,0.710,0.840,1.020,1.220,1.480,1.810,2.240,2.850,3.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.090,0.120,0.150,0.190,0.240,0.290,0.340,0.400,0.470,0.540,0.630,0.770,0.940,1.160,1.420,1.760,2.180,2.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.240,0.290,0.340,0.400,0.470,0.540,0.640,0.770,0.940,1.150,1.420,1.750,2.170,2.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.240,0.290,0.350,0.410,0.470,0.540,0.640,0.770,0.940,1.150,1.410,1.740,2.170,2.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.240,0.290,0.350,0.410,0.470,0.550,0.640,0.770,0.940,1.150,1.410,1.740,2.160,2.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.240,0.290,0.350,0.410,0.480,0.550,0.640,0.770,0.940,1.150,1.410,1.730,2.160,2.700]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.130,0.160,0.200,0.250,0.300,0.350,0.410,0.480,0.550,0.640,0.770,0.930,1.140,1.400,1.730,2.150,2.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.090,0.130,0.160,0.200,0.250,0.300,0.350,0.410,0.480,0.550,0.640,0.770,0.930,1.140,1.400,1.730,2.140,2.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.160,0.200,0.250,0.300,0.350,0.420,0.480,0.550,0.640,0.770,0.930,1.140,1.400,1.720,2.140,2.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.360,0.420,0.480,0.560,0.640,0.770,0.930,1.140,1.400,1.720,2.140,2.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.360,0.420,0.490,0.560,0.640,0.770,0.930,1.140,1.390,1.710,2.140,2.750]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.310,0.360,0.420,0.490,0.560,0.640,0.770,0.930,1.130,1.390,1.710,2.150,2.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.310,0.360,0.420,0.490,0.560,0.650,0.770,0.930,1.130,1.390,1.710,2.160,2.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.310,0.360,0.430,0.490,0.570,0.650,0.770,0.930,1.130,1.390,1.710,2.170,2.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.260,0.310,0.370,0.430,0.500,0.570,0.650,0.770,0.930,1.130,1.390,1.720,2.180,2.830]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.070,0.100,0.140,0.170,0.210,0.260,0.310,0.370,0.430,0.500,0.570,0.650,0.770,0.930,1.130,1.390,1.730,2.190,2.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.170,0.210,0.260,0.320,0.380,0.440,0.520,0.600,0.720,0.890,1.100,1.370,1.700,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.170,0.220,0.260,0.320,0.380,0.450,0.520,0.600,0.720,0.890,1.090,1.360,1.700,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.170,0.220,0.270,0.320,0.380,0.450,0.520,0.610,0.720,0.880,1.090,1.360,1.690,2.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.320,0.380,0.450,0.520,0.610,0.720,0.880,1.090,1.350,1.690,2.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.320,0.380,0.450,0.530,0.610,0.720,0.880,1.090,1.350,1.680,2.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.330,0.390,0.450,0.530,0.610,0.720,0.880,1.090,1.350,1.680,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.330,0.390,0.460,0.530,0.620,0.720,0.880,1.090,1.350,1.680,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.140,0.180,0.220,0.270,0.330,0.390,0.460,0.530,0.620,0.720,0.880,1.080,1.340,1.680,2.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.140,0.180,0.230,0.280,0.330,0.390,0.460,0.540,0.620,0.730,0.880,1.080,1.340,1.680,2.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.150,0.180,0.230,0.280,0.330,0.390,0.460,0.540,0.620,0.730,0.880,1.080,1.340,1.680,2.170]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.150,0.180,0.230,0.280,0.330,0.400,0.460,0.540,0.630,0.730,0.880,1.080,1.330,1.690,2.190]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.120,0.150,0.190,0.230,0.280,0.340,0.400,0.470,0.540,0.630,0.730,0.880,1.080,1.340,1.700,2.200]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.120,0.150,0.190,0.230,0.280,0.340,0.400,0.470,0.550,0.630,0.730,0.880,1.080,1.340,1.700,2.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.120,0.150,0.190,0.230,0.280,0.340,0.400,0.470,0.550,0.630,0.730,0.880,1.080,1.340,1.720,2.240]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.120,0.150,0.190,0.240,0.290,0.340,0.400,0.470,0.550,0.640,0.730,0.880,1.080,1.340,1.730,2.260]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.170,0.200,0.250,0.300,0.360,0.430,0.510,0.600,0.700,0.860,1.070,1.340,1.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.170,0.210,0.250,0.310,0.370,0.430,0.510,0.600,0.700,0.860,1.070,1.340,1.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.170,0.210,0.250,0.310,0.370,0.440,0.510,0.600,0.700,0.860,1.070,1.330,1.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.210,0.250,0.310,0.370,0.440,0.520,0.600,0.700,0.860,1.070,1.330,1.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.210,0.260,0.310,0.370,0.440,0.520,0.610,0.710,0.860,1.060,1.330,1.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.210,0.260,0.310,0.370,0.440,0.520,0.610,0.710,0.860,1.060,1.330,1.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.210,0.260,0.310,0.380,0.450,0.520,0.610,0.710,0.860,1.060,1.330,1.700]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.210,0.260,0.320,0.380,0.450,0.530,0.610,0.710,0.860,1.060,1.330,1.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.210,0.260,0.320,0.380,0.450,0.530,0.620,0.710,0.860,1.060,1.330,1.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.140,0.180,0.220,0.260,0.320,0.380,0.450,0.530,0.620,0.720,0.860,1.060,1.340,1.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.180,0.220,0.270,0.320,0.380,0.450,0.530,0.620,0.720,0.860,1.060,1.340,1.760]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.180,0.220,0.270,0.320,0.380,0.460,0.530,0.620,0.720,0.860,1.060,1.350,1.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.180,0.220,0.270,0.320,0.390,0.460,0.540,0.630,0.730,0.860,1.060,1.370,1.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.180,0.220,0.270,0.330,0.390,0.460,0.540,0.630,0.730,0.860,1.070,1.370,1.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.180,0.220,0.270,0.330,0.390,0.460,0.540,0.630,0.730,0.860,1.080,1.390,1.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.250,0.300,0.360,0.430,0.510,0.600,0.710,0.860,1.070,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.250,0.300,0.360,0.430,0.510,0.610,0.710,0.860,1.070,1.350]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.250,0.300,0.370,0.440,0.520,0.610,0.710,0.860,1.070,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.250,0.310,0.370,0.440,0.520,0.610,0.710,0.860,1.070,1.350]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.260,0.310,0.370,0.440,0.520,0.610,0.720,0.860,1.070,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.260,0.310,0.370,0.440,0.520,0.620,0.720,0.860,1.070,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.220,0.260,0.310,0.370,0.440,0.530,0.620,0.720,0.860,1.060,1.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.190,0.220,0.260,0.310,0.370,0.450,0.530,0.620,0.720,0.860,1.070,1.390]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.220,0.260,0.310,0.380,0.450,0.530,0.620,0.730,0.860,1.080,1.410]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.220,0.260,0.320,0.380,0.450,0.530,0.630,0.730,0.860,1.080,1.410]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.260,0.320,0.380,0.450,0.530,0.630,0.730,0.860,1.090,1.430]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.260,0.320,0.380,0.460,0.540,0.630,0.740,0.860,1.100,1.450]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.270,0.320,0.380,0.460,0.540,0.630,0.740,0.870,1.110,1.470]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.270,0.320,0.390,0.460,0.540,0.640,0.740,0.880,1.130,1.490]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.270,0.320,0.390,0.460,0.540,0.640,0.740,0.890,1.140,1.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.370,0.440,0.520,0.620,0.730,0.880,1.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.370,0.440,0.530,0.620,0.730,0.880,1.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.370,0.440,0.530,0.620,0.740,0.880,1.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.310,0.370,0.450,0.530,0.630,0.740,0.880,1.100]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.530,0.630,0.740,0.880,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.530,0.630,0.740,0.880,1.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.540,0.630,0.750,0.880,1.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.540,0.640,0.750,0.890,1.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.210,0.240,0.270,0.320,0.380,0.460,0.540,0.640,0.750,0.890,1.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.220,0.240,0.270,0.320,0.390,0.460,0.540,0.640,0.760,0.910,1.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.240,0.280,0.320,0.390,0.460,0.550,0.640,0.760,0.920,1.190]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.240,0.280,0.330,0.390,0.460,0.550,0.650,0.760,0.930,1.210]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.330,0.390,0.470,0.550,0.650,0.770,0.950,1.230]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.330,0.390,0.470,0.550,0.650,0.780,0.960,1.260]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.330,0.390,0.470,0.560,0.660,0.790,0.980,1.280]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.330,0.370,0.410,0.460,0.520,0.620,0.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.330,0.370,0.410,0.460,0.520,0.620,0.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.370,0.410,0.460,0.530,0.620,0.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.370,0.420,0.460,0.530,0.620,0.750]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.460,0.530,0.630,0.760]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.460,0.530,0.630,0.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.460,0.530,0.630,0.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.540,0.640,0.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.210,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.540,0.650,0.830]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.220,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.540,0.660,0.850]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.140,0.170,0.190,0.220,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.540,0.680,0.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.550,0.690,0.890]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.310,0.340,0.380,0.430,0.470,0.560,0.710,0.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.310,0.350,0.380,0.430,0.470,0.560,0.720,0.940]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.480,0.570,0.740,0.960]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.330,0.370,0.410,0.460,0.510,0.560,0.620]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.330,0.370,0.410,0.460,0.510,0.560,0.620]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.370,0.420,0.460,0.510,0.560,0.620]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.370,0.420,0.460,0.510,0.570,0.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.460,0.510,0.570,0.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.460,0.510,0.570,0.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.570,0.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.120,0.140,0.170,0.190,0.210,0.240,0.270,0.300,0.340,0.380,0.420,0.470,0.520,0.570,0.640]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.210,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.520,0.570,0.640]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.190,0.220,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.520,0.580,0.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.140,0.170,0.190,0.220,0.240,0.270,0.310,0.340,0.380,0.420,0.470,0.520,0.580,0.670]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.240,0.280,0.310,0.340,0.380,0.430,0.470,0.520,0.580,0.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.310,0.350,0.380,0.430,0.470,0.530,0.580,0.700]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.480,0.530,0.580,0.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.480,0.530,0.590,0.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.170,0.200,0.240,0.290,0.330,0.380,0.440,0.500,0.570,0.660,0.790,0.940,1.120,1.340,1.600,1.930,2.330,2.830]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.240,0.290,0.330,0.390,0.440,0.500,0.570,0.670,0.790,0.940,1.120,1.340,1.600,1.930,2.320,2.820]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.340,0.390,0.440,0.500,0.570,0.670,0.790,0.940,1.120,1.330,1.590,1.920,2.320,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.340,0.390,0.440,0.510,0.570,0.670,0.790,0.930,1.110,1.330,1.590,1.910,2.310,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.340,0.390,0.450,0.510,0.570,0.670,0.790,0.930,1.110,1.330,1.580,1.900,2.290,2.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.180,0.210,0.250,0.300,0.340,0.390,0.450,0.510,0.580,0.670,0.790,0.930,1.110,1.320,1.580,1.900,2.280,2.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.180,0.210,0.250,0.300,0.340,0.400,0.450,0.510,0.580,0.670,0.780,0.930,1.110,1.320,1.580,1.890,2.280,2.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.180,0.220,0.260,0.300,0.350,0.400,0.450,0.510,0.580,0.670,0.780,0.930,1.100,1.310,1.570,1.890,2.270,2.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.110,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.580,0.670,0.780,0.930,1.100,1.310,1.570,1.890,2.270,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.580,0.670,0.780,0.930,1.100,1.310,1.560,1.880,2.260,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.590,0.670,0.780,0.920,1.100,1.310,1.560,1.870,2.270,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.260,0.310,0.350,0.410,0.460,0.520,0.590,0.670,0.780,0.920,1.100,1.310,1.560,1.860,2.260,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.190,0.220,0.260,0.310,0.360,0.410,0.460,0.530,0.590,0.670,0.780,0.920,1.100,1.300,1.560,1.860,2.260,2.820]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.590,0.670,0.780,0.930,1.090,1.300,1.550,1.860,2.270,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.600,0.680,0.780,0.920,1.090,1.300,1.550,1.860,2.270,2.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.170,0.200,0.240,0.290,0.330,0.380,0.440,0.500,0.570,0.660,0.790,0.940,1.120,1.340,1.600,1.930,2.330,2.830]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.240,0.290,0.330,0.390,0.440,0.500,0.570,0.670,0.790,0.940,1.120,1.340,1.600,1.930,2.320,2.820]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.050,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.340,0.390,0.440,0.500,0.570,0.670,0.790,0.940,1.120,1.330,1.590,1.920,2.320,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.340,0.390,0.440,0.510,0.570,0.670,0.790,0.930,1.110,1.330,1.590,1.910,2.310,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.340,0.390,0.450,0.510,0.570,0.670,0.790,0.930,1.110,1.330,1.580,1.900,2.290,2.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.180,0.210,0.250,0.300,0.340,0.390,0.450,0.510,0.580,0.670,0.790,0.930,1.110,1.320,1.580,1.900,2.280,2.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.180,0.210,0.250,0.300,0.340,0.400,0.450,0.510,0.580,0.670,0.780,0.930,1.110,1.320,1.580,1.890,2.280,2.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.180,0.220,0.260,0.300,0.350,0.400,0.450,0.510,0.580,0.670,0.780,0.930,1.100,1.310,1.570,1.890,2.270,2.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.110,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.580,0.670,0.780,0.930,1.100,1.310,1.570,1.890,2.270,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.580,0.670,0.780,0.930,1.100,1.310,1.560,1.880,2.260,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.590,0.670,0.780,0.920,1.100,1.310,1.560,1.870,2.270,2.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.260,0.310,0.350,0.410,0.460,0.520,0.590,0.670,0.780,0.920,1.100,1.310,1.560,1.860,2.260,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.190,0.220,0.260,0.310,0.360,0.410,0.460,0.530,0.590,0.670,0.780,0.920,1.100,1.300,1.560,1.860,2.260,2.820]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.590,0.670,0.780,0.930,1.090,1.300,1.550,1.860,2.270,2.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.600,0.680,0.780,0.920,1.090,1.300,1.550,1.860,2.270,2.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.090,0.120,0.160,0.200,0.240,0.290,0.340,0.390,0.450,0.520,0.590,0.700,0.830,1.000,1.210,1.460,1.770,2.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.390,0.460,0.520,0.600,0.700,0.830,1.000,1.210,1.460,1.760,2.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.400,0.460,0.520,0.600,0.700,0.830,1.000,1.200,1.450,1.760,2.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.400,0.460,0.530,0.600,0.700,0.830,1.000,1.200,1.450,1.750,2.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.160,0.200,0.250,0.290,0.340,0.400,0.460,0.530,0.600,0.700,0.830,1.000,1.200,1.440,1.750,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.200,0.250,0.290,0.350,0.400,0.460,0.530,0.600,0.700,0.830,0.990,1.200,1.440,1.750,2.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.400,0.470,0.530,0.610,0.700,0.830,0.990,1.190,1.440,1.740,2.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.530,0.610,0.700,0.830,0.990,1.190,1.440,1.730,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.080,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.540,0.610,0.700,0.830,0.990,1.190,1.430,1.730,2.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.080,0.100,0.140,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.540,0.610,0.700,0.830,0.990,1.190,1.430,1.730,2.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.080,0.100,0.140,0.170,0.210,0.260,0.300,0.360,0.410,0.470,0.540,0.620,0.700,0.830,0.990,1.190,1.430,1.730,2.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.080,0.110,0.140,0.170,0.210,0.260,0.300,0.360,0.410,0.480,0.540,0.620,0.710,0.830,0.990,1.190,1.420,1.730,2.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.080,0.110,0.140,0.180,0.210,0.260,0.310,0.360,0.420,0.480,0.550,0.620,0.710,0.830,0.990,1.180,1.420,1.730,2.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.060,0.080,0.110,0.140,0.180,0.220,0.260,0.310,0.360,0.420,0.480,0.550,0.620,0.710,0.830,0.990,1.180,1.420,1.740,2.170]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.060,0.080,0.110,0.140,0.180,0.220,0.260,0.310,0.360,0.420,0.480,0.550,0.630,0.710,0.830,0.990,1.180,1.420,1.740,2.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.130,0.170,0.210,0.250,0.310,0.360,0.420,0.490,0.570,0.650,0.770,0.930,1.130,1.370,1.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.130,0.170,0.210,0.260,0.310,0.360,0.430,0.490,0.570,0.650,0.770,0.930,1.130,1.370,1.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.110,0.140,0.170,0.210,0.260,0.310,0.370,0.430,0.500,0.570,0.660,0.770,0.930,1.120,1.370,1.670]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.110,0.140,0.170,0.210,0.260,0.310,0.370,0.430,0.500,0.570,0.660,0.770,0.930,1.120,1.370,1.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.110,0.140,0.170,0.220,0.260,0.310,0.370,0.430,0.500,0.580,0.660,0.770,0.930,1.120,1.370,1.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.110,0.140,0.180,0.220,0.260,0.310,0.370,0.430,0.500,0.580,0.660,0.770,0.920,1.120,1.360,1.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.110,0.140,0.180,0.220,0.260,0.320,0.370,0.440,0.500,0.580,0.670,0.770,0.930,1.110,1.350,1.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.320,0.370,0.440,0.510,0.580,0.670,0.770,0.920,1.110,1.350,1.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.320,0.380,0.440,0.510,0.590,0.670,0.770,0.920,1.110,1.350,1.670]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.320,0.380,0.440,0.510,0.590,0.670,0.770,0.920,1.110,1.350,1.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.140,0.180,0.220,0.270,0.320,0.380,0.440,0.510,0.590,0.680,0.780,0.920,1.110,1.350,1.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.150,0.180,0.230,0.270,0.320,0.380,0.450,0.520,0.590,0.680,0.780,0.920,1.110,1.350,1.690]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.110,0.150,0.180,0.230,0.270,0.330,0.380,0.450,0.520,0.600,0.680,0.780,0.920,1.110,1.360,1.700]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.120,0.150,0.190,0.230,0.280,0.330,0.390,0.450,0.520,0.600,0.680,0.780,0.920,1.110,1.360,1.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.120,0.150,0.190,0.230,0.280,0.330,0.390,0.450,0.520,0.600,0.690,0.780,0.920,1.110,1.370,1.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.160,0.190,0.240,0.290,0.340,0.410,0.480,0.560,0.640,0.740,0.890,1.090,1.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.160,0.200,0.240,0.290,0.350,0.410,0.480,0.560,0.650,0.750,0.890,1.080,1.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.160,0.200,0.240,0.290,0.350,0.410,0.480,0.560,0.650,0.750,0.890,1.080,1.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.160,0.200,0.240,0.290,0.350,0.410,0.480,0.560,0.650,0.750,0.890,1.080,1.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.160,0.200,0.240,0.290,0.350,0.410,0.490,0.560,0.650,0.750,0.890,1.080,1.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.160,0.200,0.240,0.300,0.350,0.420,0.490,0.570,0.650,0.750,0.890,1.080,1.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.160,0.200,0.250,0.300,0.350,0.420,0.490,0.570,0.660,0.760,0.890,1.080,1.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.170,0.200,0.250,0.300,0.360,0.420,0.490,0.570,0.660,0.760,0.890,1.070,1.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.170,0.200,0.250,0.300,0.360,0.420,0.490,0.570,0.660,0.760,0.890,1.070,1.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.170,0.210,0.250,0.300,0.360,0.420,0.500,0.580,0.660,0.760,0.890,1.070,1.340]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.170,0.210,0.250,0.300,0.360,0.430,0.500,0.580,0.670,0.770,0.890,1.080,1.350]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.170,0.210,0.250,0.310,0.360,0.430,0.500,0.580,0.670,0.770,0.890,1.080,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.170,0.210,0.260,0.310,0.360,0.430,0.500,0.580,0.670,0.770,0.890,1.090,1.370]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.170,0.210,0.260,0.310,0.370,0.430,0.500,0.590,0.680,0.770,0.890,1.100,1.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.170,0.210,0.260,0.310,0.370,0.430,0.510,0.590,0.680,0.780,0.900,1.100,1.390]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.230,0.280,0.340,0.400,0.470,0.550,0.650,0.750,0.880,1.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.240,0.280,0.340,0.400,0.470,0.560,0.650,0.750,0.880,1.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.240,0.280,0.340,0.400,0.480,0.560,0.650,0.760,0.880,1.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.240,0.290,0.340,0.410,0.480,0.560,0.650,0.760,0.880,1.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.240,0.290,0.340,0.410,0.480,0.560,0.660,0.760,0.880,1.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.170,0.200,0.240,0.290,0.340,0.410,0.480,0.560,0.660,0.760,0.880,1.060]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.240,0.290,0.350,0.410,0.480,0.570,0.660,0.770,0.880,1.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.240,0.290,0.350,0.410,0.490,0.570,0.660,0.770,0.890,1.080]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.240,0.290,0.350,0.410,0.490,0.570,0.670,0.770,0.890,1.080]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.240,0.290,0.350,0.420,0.490,0.570,0.670,0.770,0.890,1.090]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.350,0.420,0.490,0.580,0.670,0.780,0.900,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.350,0.420,0.490,0.580,0.670,0.780,0.910,1.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.420,0.500,0.580,0.680,0.780,0.920,1.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.420,0.500,0.580,0.680,0.790,0.930,1.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.430,0.500,0.590,0.680,0.790,0.940,1.160]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.290,0.340,0.400,0.480,0.560,0.660,0.770,0.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.290,0.340,0.400,0.480,0.560,0.660,0.770,0.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.290,0.340,0.410,0.480,0.570,0.660,0.780,0.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.290,0.340,0.410,0.480,0.570,0.670,0.780,0.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.290,0.350,0.410,0.480,0.570,0.670,0.780,0.910]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.170,0.200,0.220,0.250,0.290,0.350,0.410,0.490,0.570,0.670,0.780,0.910]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.220,0.250,0.290,0.350,0.410,0.490,0.580,0.670,0.790,0.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.220,0.250,0.300,0.350,0.420,0.490,0.580,0.680,0.790,0.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.230,0.250,0.300,0.350,0.420,0.490,0.580,0.680,0.790,0.940]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.230,0.250,0.300,0.350,0.420,0.500,0.580,0.680,0.800,0.960]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.420,0.500,0.590,0.680,0.810,0.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.420,0.500,0.590,0.690,0.810,0.990]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.420,0.500,0.590,0.690,0.830,1.010]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.430,0.500,0.590,0.690,0.840,1.030]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.310,0.360,0.430,0.510,0.590,0.700,0.850,1.050]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.340,0.380,0.420,0.470,0.550,0.640]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.340,0.380,0.420,0.470,0.550,0.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.340,0.380,0.420,0.470,0.550,0.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.380,0.420,0.470,0.550,0.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.380,0.430,0.480,0.550,0.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.480,0.560,0.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.480,0.560,0.670]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.480,0.560,0.680]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.230,0.250,0.280,0.320,0.350,0.390,0.430,0.480,0.560,0.700]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.230,0.250,0.280,0.320,0.350,0.390,0.430,0.480,0.570,0.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.250,0.280,0.320,0.350,0.390,0.430,0.490,0.580,0.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.490,0.590,0.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.350,0.390,0.440,0.490,0.600,0.760]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.490,0.610,0.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.500,0.620,0.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.340,0.380,0.420,0.470,0.520,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.340,0.380,0.420,0.470,0.520,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.380,0.420,0.470,0.520,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.380,0.430,0.470,0.520,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.110,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.470,0.520,0.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.170,0.200,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.470,0.520,0.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.220,0.250,0.280,0.310,0.350,0.390,0.430,0.470,0.520,0.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.220,0.250,0.280,0.320,0.350,0.390,0.430,0.480,0.530,0.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.230,0.250,0.280,0.320,0.350,0.390,0.430,0.480,0.530,0.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.130,0.150,0.180,0.200,0.230,0.250,0.280,0.320,0.350,0.390,0.430,0.480,0.530,0.590]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.250,0.290,0.320,0.350,0.390,0.430,0.480,0.530,0.590]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.080,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.350,0.390,0.440,0.480,0.530,0.590]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.360,0.390,0.440,0.480,0.540,0.590]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.490,0.540,0.600]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.010,0.010,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.100,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.490,0.540,0.610]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.600,0.690,0.810,0.950,1.130,1.330,1.580,1.880,2.490]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.320,0.360,0.410,0.470,0.530,0.600,0.690,0.810,0.950,1.120,1.330,1.570,1.880,2.460]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.230,0.270,0.320,0.360,0.420,0.470,0.530,0.600,0.690,0.810,0.950,1.120,1.320,1.570,1.860,2.420]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.230,0.280,0.320,0.370,0.420,0.470,0.530,0.600,0.690,0.810,0.950,1.120,1.320,1.560,1.850,2.400]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.320,0.370,0.420,0.480,0.540,0.600,0.690,0.810,0.950,1.120,1.320,1.560,1.850,2.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.060,0.080,0.110,0.130,0.170,0.200,0.240,0.280,0.320,0.370,0.420,0.480,0.540,0.600,0.690,0.810,0.950,1.110,1.310,1.560,1.840,2.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.330,0.370,0.420,0.480,0.540,0.610,0.690,0.810,0.950,1.110,1.310,1.550,1.830,2.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.330,0.370,0.430,0.480,0.540,0.610,0.690,0.810,0.950,1.110,1.300,1.540,1.820,2.290]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.240,0.280,0.330,0.380,0.430,0.480,0.540,0.610,0.690,0.810,0.940,1.110,1.300,1.540,1.820,2.280]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.330,0.380,0.430,0.490,0.550,0.610,0.690,0.810,0.940,1.100,1.300,1.530,1.810,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.330,0.380,0.430,0.490,0.550,0.620,0.690,0.810,0.940,1.100,1.300,1.530,1.810,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.090,0.110,0.140,0.180,0.210,0.250,0.290,0.330,0.380,0.440,0.490,0.550,0.620,0.700,0.800,0.940,1.100,1.300,1.530,1.810,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.090,0.110,0.140,0.180,0.210,0.250,0.290,0.340,0.380,0.440,0.490,0.550,0.620,0.700,0.800,0.940,1.100,1.290,1.530,1.810,2.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.210,0.250,0.290,0.340,0.390,0.440,0.500,0.560,0.620,0.700,0.810,0.940,1.100,1.290,1.520,1.810,2.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.180,0.220,0.250,0.300,0.340,0.390,0.440,0.500,0.560,0.620,0.700,0.810,0.940,1.100,1.290,1.520,1.810,2.210]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.600,0.690,0.810,0.950,1.130,1.330,1.580,1.880,2.490]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.320,0.360,0.410,0.470,0.530,0.600,0.690,0.810,0.950,1.120,1.330,1.570,1.880,2.460]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.230,0.270,0.320,0.360,0.420,0.470,0.530,0.600,0.690,0.810,0.950,1.120,1.320,1.570,1.860,2.420]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.230,0.280,0.320,0.370,0.420,0.470,0.530,0.600,0.690,0.810,0.950,1.120,1.320,1.560,1.850,2.400]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.320,0.370,0.420,0.480,0.540,0.600,0.690,0.810,0.950,1.120,1.320,1.560,1.850,2.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.030,0.060,0.080,0.110,0.130,0.170,0.200,0.240,0.280,0.320,0.370,0.420,0.480,0.540,0.600,0.690,0.810,0.950,1.110,1.310,1.560,1.840,2.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.330,0.370,0.420,0.480,0.540,0.610,0.690,0.810,0.950,1.110,1.310,1.550,1.830,2.320]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.330,0.370,0.430,0.480,0.540,0.610,0.690,0.810,0.950,1.110,1.300,1.540,1.820,2.290]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.240,0.280,0.330,0.380,0.430,0.480,0.540,0.610,0.690,0.810,0.940,1.110,1.300,1.540,1.820,2.280]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.330,0.380,0.430,0.490,0.550,0.610,0.690,0.810,0.940,1.100,1.300,1.530,1.810,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.250,0.290,0.330,0.380,0.430,0.490,0.550,0.620,0.690,0.810,0.940,1.100,1.300,1.530,1.810,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.090,0.110,0.140,0.180,0.210,0.250,0.290,0.330,0.380,0.440,0.490,0.550,0.620,0.700,0.800,0.940,1.100,1.300,1.530,1.810,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.090,0.110,0.140,0.180,0.210,0.250,0.290,0.340,0.380,0.440,0.490,0.550,0.620,0.700,0.800,0.940,1.100,1.290,1.530,1.810,2.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.090,0.120,0.150,0.180,0.210,0.250,0.290,0.340,0.390,0.440,0.500,0.560,0.620,0.700,0.810,0.940,1.100,1.290,1.520,1.810,2.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.020,0.040,0.070,0.090,0.120,0.150,0.180,0.220,0.250,0.300,0.340,0.390,0.440,0.500,0.560,0.620,0.700,0.810,0.940,1.100,1.290,1.520,1.810,2.210]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.060,0.090,0.110,0.150,0.180,0.220,0.260,0.310,0.360,0.420,0.480,0.550,0.620,0.720,0.840,1.000,1.190,1.430,1.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.270,0.310,0.360,0.420,0.480,0.550,0.620,0.720,0.840,1.000,1.190,1.430,1.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.060,0.090,0.120,0.150,0.180,0.220,0.270,0.310,0.370,0.420,0.480,0.550,0.620,0.720,0.840,1.000,1.190,1.410,1.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.060,0.090,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.420,0.490,0.550,0.620,0.720,0.840,1.000,1.190,1.410,1.850]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.550,0.630,0.720,0.840,0.990,1.180,1.410,1.820]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.560,0.630,0.720,0.840,0.990,1.180,1.400,1.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.560,0.630,0.720,0.840,0.990,1.170,1.400,1.780]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.090,0.120,0.160,0.190,0.230,0.280,0.320,0.380,0.430,0.490,0.560,0.630,0.720,0.840,0.990,1.170,1.390,1.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.090,0.120,0.160,0.190,0.230,0.280,0.330,0.380,0.430,0.500,0.560,0.640,0.720,0.840,0.990,1.170,1.390,1.750]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.380,0.440,0.500,0.570,0.640,0.720,0.840,0.990,1.170,1.390,1.740]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.380,0.440,0.500,0.570,0.640,0.720,0.840,0.990,1.170,1.390,1.730]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.380,0.440,0.500,0.570,0.640,0.730,0.840,0.990,1.160,1.380,1.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.390,0.440,0.510,0.570,0.650,0.730,0.840,0.990,1.160,1.380,1.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.240,0.290,0.330,0.390,0.440,0.510,0.570,0.650,0.730,0.840,0.980,1.160,1.390,1.720]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.040,0.050,0.070,0.100,0.130,0.170,0.200,0.240,0.290,0.340,0.390,0.450,0.510,0.580,0.650,0.730,0.840,0.980,1.160,1.390,1.710]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.120,0.150,0.190,0.230,0.280,0.330,0.390,0.450,0.520,0.590,0.670,0.780,0.920,1.120,1.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.100,0.120,0.150,0.190,0.230,0.280,0.330,0.390,0.450,0.520,0.590,0.680,0.780,0.920,1.100,1.500]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.100,0.120,0.160,0.190,0.230,0.280,0.330,0.390,0.450,0.520,0.600,0.680,0.780,0.920,1.100,1.480]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.100,0.120,0.160,0.190,0.240,0.280,0.330,0.390,0.450,0.520,0.600,0.680,0.780,0.920,1.100,1.470]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.100,0.120,0.160,0.200,0.240,0.280,0.340,0.390,0.460,0.530,0.600,0.680,0.780,0.920,1.090,1.440]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.400,0.460,0.530,0.600,0.690,0.780,0.920,1.090,1.430]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.400,0.460,0.530,0.600,0.690,0.780,0.920,1.090,1.410]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.400,0.460,0.530,0.610,0.690,0.780,0.920,1.090,1.400]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.160,0.200,0.240,0.290,0.340,0.400,0.460,0.530,0.610,0.690,0.790,0.920,1.090,1.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.160,0.200,0.250,0.290,0.350,0.400,0.470,0.540,0.610,0.700,0.790,0.920,1.090,1.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.170,0.200,0.250,0.290,0.350,0.400,0.470,0.540,0.620,0.700,0.790,0.920,1.090,1.370]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.540,0.620,0.700,0.790,0.920,1.090,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.540,0.620,0.700,0.800,0.920,1.090,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.100,0.130,0.170,0.210,0.250,0.300,0.350,0.410,0.470,0.540,0.620,0.710,0.800,0.920,1.090,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.110,0.140,0.170,0.210,0.250,0.300,0.350,0.410,0.480,0.550,0.620,0.710,0.800,0.920,1.100,1.360]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.170,0.210,0.260,0.310,0.370,0.430,0.500,0.580,0.660,0.760,0.900,1.210]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.180,0.210,0.260,0.310,0.370,0.430,0.500,0.580,0.670,0.760,0.890,1.200]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.180,0.220,0.260,0.310,0.370,0.430,0.500,0.580,0.670,0.770,0.880,1.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.150,0.180,0.220,0.260,0.310,0.370,0.430,0.510,0.580,0.670,0.770,0.880,1.170]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.150,0.180,0.220,0.260,0.320,0.370,0.440,0.510,0.590,0.670,0.770,0.880,1.150]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.150,0.180,0.220,0.270,0.320,0.370,0.440,0.510,0.590,0.680,0.770,0.890,1.140]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.150,0.180,0.220,0.270,0.320,0.380,0.440,0.510,0.590,0.680,0.780,0.890,1.130]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.150,0.180,0.220,0.270,0.320,0.380,0.440,0.510,0.590,0.680,0.780,0.890,1.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.180,0.220,0.270,0.320,0.380,0.440,0.520,0.600,0.680,0.780,0.890,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.180,0.230,0.270,0.320,0.380,0.450,0.520,0.600,0.690,0.780,0.890,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.190,0.230,0.270,0.330,0.380,0.450,0.520,0.600,0.690,0.790,0.900,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.190,0.230,0.270,0.330,0.390,0.450,0.520,0.600,0.690,0.790,0.900,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.190,0.230,0.280,0.330,0.390,0.450,0.520,0.600,0.690,0.790,0.910,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.190,0.230,0.280,0.330,0.390,0.450,0.530,0.610,0.700,0.800,0.920,1.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.160,0.190,0.230,0.280,0.330,0.390,0.460,0.530,0.610,0.700,0.800,0.920,1.120]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.420,0.490,0.570,0.670,0.770,0.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.420,0.490,0.580,0.670,0.770,0.960]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.420,0.500,0.580,0.670,0.770,0.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.250,0.300,0.360,0.430,0.500,0.580,0.670,0.770,0.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.260,0.310,0.360,0.430,0.500,0.580,0.670,0.780,0.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.260,0.310,0.360,0.430,0.500,0.580,0.680,0.780,0.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.220,0.260,0.310,0.370,0.430,0.500,0.590,0.680,0.780,0.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.220,0.260,0.310,0.370,0.430,0.510,0.590,0.680,0.790,0.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.190,0.220,0.260,0.310,0.370,0.440,0.510,0.590,0.680,0.790,0.920]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.220,0.260,0.310,0.370,0.440,0.510,0.590,0.690,0.790,0.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.220,0.260,0.310,0.370,0.440,0.510,0.600,0.690,0.790,0.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.220,0.270,0.320,0.380,0.440,0.520,0.600,0.690,0.800,0.940]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.270,0.320,0.380,0.440,0.520,0.600,0.690,0.810,0.960]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.220,0.270,0.320,0.380,0.450,0.520,0.600,0.700,0.820,0.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.230,0.270,0.320,0.380,0.450,0.520,0.610,0.700,0.820,0.990]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.420,0.500,0.580,0.680,0.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.420,0.500,0.580,0.680,0.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.300,0.360,0.420,0.500,0.580,0.680,0.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.310,0.360,0.430,0.500,0.590,0.680,0.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.310,0.360,0.430,0.500,0.590,0.690,0.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.310,0.360,0.430,0.510,0.590,0.690,0.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.310,0.370,0.430,0.510,0.590,0.690,0.800]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.310,0.370,0.430,0.510,0.600,0.690,0.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.270,0.310,0.370,0.440,0.510,0.600,0.700,0.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.230,0.270,0.310,0.370,0.440,0.510,0.600,0.700,0.830]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.270,0.320,0.370,0.440,0.520,0.600,0.700,0.840]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.270,0.320,0.370,0.440,0.520,0.600,0.710,0.850]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.320,0.380,0.440,0.520,0.610,0.710,0.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.520,0.610,0.720,0.880]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.320,0.380,0.450,0.520,0.610,0.730,0.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.280,0.320,0.350,0.390,0.430,0.480,0.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.480,0.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.480,0.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.480,0.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.480,0.560]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.490,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.360,0.390,0.430,0.490,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.360,0.390,0.440,0.490,0.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.490,0.580]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.490,0.600]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.260,0.290,0.330,0.360,0.400,0.440,0.500,0.610]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.260,0.290,0.330,0.360,0.400,0.440,0.500,0.620]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.260,0.290,0.330,0.360,0.400,0.440,0.510,0.630]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.300,0.330,0.360,0.400,0.440,0.520,0.650]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.300,0.330,0.370,0.400,0.450,0.530,0.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.280,0.320,0.350,0.390,0.430,0.470,0.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.200,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.470,0.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.470,0.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.480,0.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.350,0.390,0.430,0.480,0.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.060,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.360,0.390,0.430,0.480,0.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.360,0.390,0.440,0.480,0.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.180,0.210,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.480,0.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.120,0.140,0.160,0.190,0.210,0.230,0.260,0.290,0.320,0.360,0.400,0.440,0.480,0.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.260,0.290,0.330,0.360,0.400,0.440,0.490,0.530]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.260,0.290,0.330,0.360,0.400,0.440,0.490,0.540]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.140,0.160,0.190,0.210,0.240,0.260,0.290,0.330,0.360,0.400,0.440,0.490,0.540]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.300,0.330,0.360,0.400,0.440,0.490,0.540]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.300,0.330,0.360,0.400,0.450,0.490,0.540]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.030,0.030,0.040,0.050,0.070,0.080,0.090,0.110,0.130,0.150,0.170,0.190,0.210,0.240,0.270,0.300,0.330,0.370,0.410,0.450,0.490,0.550]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.040,0.060,0.090,0.110,0.140,0.170,0.200,0.240,0.280,0.320,0.360,0.410,0.460,0.520,0.570,0.650,0.750,0.870,1.010,1.270,1.710,2.390,3.510]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.040,0.070,0.090,0.110,0.140,0.170,0.210,0.240,0.280,0.320,0.360,0.410,0.460,0.520,0.580,0.650,0.750,0.870,1.010,1.260,1.680,2.340,3.430]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.140,0.170,0.210,0.240,0.280,0.320,0.370,0.410,0.460,0.520,0.580,0.650,0.750,0.870,1.010,1.240,1.660,2.310,3.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.210,0.240,0.280,0.320,0.370,0.420,0.470,0.520,0.580,0.660,0.750,0.870,1.010,1.230,1.630,2.280,3.340]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.210,0.250,0.280,0.330,0.370,0.420,0.470,0.520,0.580,0.660,0.750,0.870,1.000,1.210,1.610,2.230,3.260]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.210,0.250,0.290,0.330,0.370,0.420,0.470,0.530,0.590,0.660,0.750,0.870,1.000,1.200,1.590,2.210,3.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.120,0.150,0.180,0.210,0.250,0.290,0.330,0.370,0.420,0.470,0.530,0.590,0.660,0.750,0.860,1.000,1.190,1.560,2.170,3.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.020,0.030,0.050,0.070,0.100,0.120,0.150,0.180,0.220,0.250,0.290,0.330,0.380,0.420,0.480,0.530,0.590,0.660,0.750,0.860,1.000,1.170,1.550,2.140,3.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.020,0.030,0.050,0.070,0.100,0.120,0.150,0.180,0.220,0.250,0.290,0.330,0.380,0.430,0.480,0.530,0.590,0.660,0.750,0.860,1.000,1.170,1.520,2.100,3.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.290,0.340,0.380,0.430,0.480,0.540,0.600,0.660,0.750,0.860,1.000,1.160,1.510,2.070,3.010]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.300,0.340,0.380,0.430,0.480,0.540,0.600,0.660,0.750,0.860,0.990,1.150,1.480,2.050,2.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.300,0.340,0.380,0.430,0.480,0.540,0.600,0.670,0.750,0.860,0.990,1.150,1.470,2.010,2.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.300,0.340,0.390,0.440,0.490,0.540,0.600,0.670,0.750,0.860,0.990,1.140,1.440,1.990,2.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.130,0.160,0.190,0.230,0.260,0.300,0.340,0.390,0.440,0.490,0.550,0.610,0.670,0.750,0.860,0.990,1.140,1.430,1.960,2.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.130,0.160,0.190,0.230,0.260,0.300,0.350,0.390,0.440,0.490,0.550,0.610,0.670,0.750,0.860,0.990,1.140,1.410,1.940,2.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.040,0.060,0.090,0.110,0.140,0.170,0.200,0.240,0.280,0.320,0.360,0.410,0.460,0.520,0.570,0.650,0.750,0.870,1.010,1.270,1.710,2.390,3.510]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.040,0.070,0.090,0.110,0.140,0.170,0.210,0.240,0.280,0.320,0.360,0.410,0.460,0.520,0.580,0.650,0.750,0.870,1.010,1.260,1.680,2.340,3.430]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.140,0.170,0.210,0.240,0.280,0.320,0.370,0.410,0.460,0.520,0.580,0.650,0.750,0.870,1.010,1.240,1.660,2.310,3.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.210,0.240,0.280,0.320,0.370,0.420,0.470,0.520,0.580,0.660,0.750,0.870,1.010,1.230,1.630,2.280,3.340]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.210,0.250,0.280,0.330,0.370,0.420,0.470,0.520,0.580,0.660,0.750,0.870,1.000,1.210,1.610,2.230,3.260]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.210,0.250,0.290,0.330,0.370,0.420,0.470,0.530,0.590,0.660,0.750,0.870,1.000,1.200,1.590,2.210,3.220]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.030,0.050,0.070,0.100,0.120,0.150,0.180,0.210,0.250,0.290,0.330,0.370,0.420,0.470,0.530,0.590,0.660,0.750,0.860,1.000,1.190,1.560,2.170,3.180]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.020,0.030,0.050,0.070,0.100,0.120,0.150,0.180,0.220,0.250,0.290,0.330,0.380,0.420,0.480,0.530,0.590,0.660,0.750,0.860,1.000,1.170,1.550,2.140,3.110]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.020,0.030,0.050,0.070,0.100,0.120,0.150,0.180,0.220,0.250,0.290,0.330,0.380,0.430,0.480,0.530,0.590,0.660,0.750,0.860,1.000,1.170,1.520,2.100,3.070]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.030,0.050,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.290,0.340,0.380,0.430,0.480,0.540,0.600,0.660,0.750,0.860,1.000,1.160,1.510,2.070,3.010]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.300,0.340,0.380,0.430,0.480,0.540,0.600,0.660,0.750,0.860,0.990,1.150,1.480,2.050,2.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.300,0.340,0.380,0.430,0.480,0.540,0.600,0.670,0.750,0.860,0.990,1.150,1.470,2.010,2.950]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.100,0.130,0.160,0.190,0.220,0.260,0.300,0.340,0.390,0.440,0.490,0.540,0.600,0.670,0.750,0.860,0.990,1.140,1.440,1.990,2.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.130,0.160,0.190,0.230,0.260,0.300,0.340,0.390,0.440,0.490,0.550,0.610,0.670,0.750,0.860,0.990,1.140,1.430,1.960,2.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.010,0.020,0.040,0.060,0.080,0.110,0.130,0.160,0.190,0.230,0.260,0.300,0.350,0.390,0.440,0.490,0.550,0.610,0.670,0.750,0.860,0.990,1.140,1.410,1.940,2.860]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.090,0.120,0.150,0.180,0.220,0.260,0.300,0.350,0.400,0.460,0.520,0.590,0.660,0.760,0.970,1.300,1.820,2.660]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.090,0.120,0.150,0.190,0.220,0.260,0.310,0.350,0.410,0.460,0.520,0.590,0.660,0.760,0.950,1.280,1.790,2.600]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.090,0.120,0.150,0.190,0.220,0.260,0.310,0.360,0.410,0.460,0.520,0.590,0.660,0.760,0.940,1.260,1.760,2.570]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.590,0.660,0.760,0.930,1.250,1.730,2.520]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.100,0.120,0.160,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.600,0.670,0.760,0.920,1.230,1.710,2.480]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.310,0.360,0.410,0.470,0.530,0.600,0.670,0.760,0.910,1.220,1.690,2.460]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.320,0.360,0.420,0.470,0.530,0.600,0.670,0.760,0.900,1.200,1.660,2.400]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.190,0.230,0.270,0.320,0.370,0.420,0.470,0.540,0.600,0.670,0.760,0.890,1.180,1.640,2.380]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.050,0.070,0.100,0.130,0.160,0.200,0.230,0.270,0.320,0.370,0.420,0.480,0.540,0.600,0.680,0.760,0.890,1.170,1.610,2.330]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.050,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.320,0.370,0.420,0.480,0.540,0.610,0.680,0.760,0.880,1.150,1.590,2.310]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.050,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.320,0.370,0.420,0.480,0.540,0.610,0.680,0.760,0.870,1.140,1.560,2.270]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.080,0.100,0.130,0.170,0.200,0.240,0.280,0.320,0.370,0.430,0.480,0.550,0.610,0.680,0.760,0.870,1.120,1.550,2.250]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.080,0.100,0.130,0.170,0.200,0.240,0.280,0.330,0.370,0.430,0.490,0.550,0.610,0.690,0.770,0.870,1.110,1.520,2.240]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.200,0.240,0.280,0.330,0.380,0.430,0.490,0.550,0.620,0.690,0.770,0.880,1.100,1.510,2.200]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.040,0.060,0.080,0.110,0.140,0.170,0.210,0.240,0.280,0.330,0.380,0.430,0.490,0.550,0.620,0.690,0.770,0.880,1.090,1.490,2.190]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.120,0.150,0.180,0.220,0.270,0.310,0.370,0.420,0.480,0.550,0.630,0.740,1.000,1.410,2.050]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.120,0.150,0.190,0.220,0.270,0.310,0.370,0.420,0.490,0.550,0.630,0.740,0.990,1.380,2.030]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.560,0.630,0.730,0.970,1.370,1.990]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.090,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.560,0.630,0.730,0.960,1.340,1.970]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.100,0.120,0.150,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.560,0.630,0.720,0.950,1.330,1.930]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.100,0.120,0.160,0.190,0.230,0.270,0.320,0.370,0.430,0.490,0.560,0.640,0.720,0.930,1.300,1.900]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.070,0.100,0.120,0.160,0.190,0.230,0.280,0.320,0.380,0.430,0.500,0.560,0.640,0.720,0.930,1.280,1.870]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.100,0.130,0.160,0.190,0.230,0.280,0.330,0.380,0.440,0.500,0.570,0.640,0.720,0.910,1.270,1.850]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.100,0.130,0.160,0.190,0.240,0.280,0.330,0.380,0.440,0.500,0.570,0.640,0.730,0.900,1.250,1.810]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.380,0.440,0.500,0.570,0.650,0.730,0.900,1.230,1.790]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.380,0.440,0.510,0.570,0.650,0.730,0.880,1.210,1.770]
+-        },
+-        {
+-            "relative_illumination": [0.000,0.000,0.000,0.000,0.010,0.010,0.020,0.020,0.030,0.040,0.050,0.060,0.080,0.100,0.130,0.160,0.200,0.240,0.280,0.330,0.390,0.440,0.510,0.580,0.650,0.730,0.880,1.200,1.750]
+-        },
+-        {
+````
+
+</details>
+
+**`XCD35-100E/relative_illumination_content_c0_t1.json`**
+
+JSON 按值比对（与键序无关）: **56520 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `aperture[7]` | `72` | `64` |
+| `aperture[8]` | `84` | `68` |
+| `aperture[9]` | — | `72` |
+| `aperture[10]` | — | `84` |
+| `aperture[11]` | — | `96` |
+| `relative_illumination_constants[0].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[0].relative_illumination[2]` | `0.01` | `0.0057` |
+| `relative_illumination_constants[0].relative_illumination[3]` | `0.02` | `0.0209` |
+| `relative_illumination_constants[0].relative_illumination[4]` | `0.04` | `0.0387` |
+| `relative_illumination_constants[0].relative_illumination[5]` | `0.06` | `0.0593` |
+| `relative_illumination_constants[0].relative_illumination[6]` | `0.08` | `0.0814` |
+| `relative_illumination_constants[0].relative_illumination[7]` | `0.11` | `0.1059` |
+| `relative_illumination_constants[0].relative_illumination[8]` | `0.13` | `0.1322` |
+| `relative_illumination_constants[0].relative_illumination[9]` | `0.16` | `0.1602` |
+| `relative_illumination_constants[0].relative_illumination[10]` | `0.19` | `0.1912` |
+| `relative_illumination_constants[0].relative_illumination[11]` | `0.22` | `0.2241` |
+| `relative_illumination_constants[0].relative_illumination[12]` | `0.26` | `0.2595` |
+| `relative_illumination_constants[0].relative_illumination[13]` | `0.3` | `0.2973` |
+| `relative_illumination_constants[0].relative_illumination[14]` | `0.34` | `0.3382` |
+| `relative_illumination_constants[0].relative_illumination[15]` | `0.38` | `0.3825` |
+| `relative_illumination_constants[0].relative_illumination[16]` | `0.43` | `0.4289` |
+| `relative_illumination_constants[0].relative_illumination[17]` | `0.48` | `0.4794` |
+| `relative_illumination_constants[0].relative_illumination[18]` | `0.53` | `0.5329` |
+| `relative_illumination_constants[0].relative_illumination[19]` | `0.6` | `0.5976` |
+| `relative_illumination_constants[0].relative_illumination[21]` | `0.83` | `0.8309` |
+| `relative_illumination_constants[0].relative_illumination[22]` | `1.0` | `0.9968` |
+| `relative_illumination_constants[0].relative_illumination[23]` | `1.2` | `1.2011` |
+| `relative_illumination_constants[0].relative_illumination[24]` | `1.46` | `1.4582` |
+| `relative_illumination_constants[0].relative_illumination[25]` | `1.78` | `1.7841` |
+| `relative_illumination_constants[0].relative_illumination[26]` | `2.18` | `2.1823` |
+| `relative_illumination_constants[0].relative_illumination[27]` | `2.72` | `2.7181` |
+| `relative_illumination_constants[0].relative_illumination[28]` | `3.43` | `3.434` |
+| `relative_illumination_constants[1].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[1].relative_illumination[2]` | `0.01` | `0.0066` |
+| `relative_illumination_constants[1].relative_illumination[3]` | `0.02` | `0.0219` |
+| `relative_illumination_constants[1].relative_illumination[4]` | `0.04` | `0.0402` |
+| `relative_illumination_constants[1].relative_illumination[5]` | `0.06` | `0.0609` |
+| `relative_illumination_constants[1].relative_illumination[6]` | `0.08` | `0.0832` |
+| `relative_illumination_constants[1].relative_illumination[7]` | `0.11` | `0.1073` |
+| `relative_illumination_constants[1].relative_illumination[8]` | `0.13` | `0.1333` |
+| `relative_illumination_constants[1].relative_illumination[9]` | `0.16` | `0.1616` |
+| `relative_illumination_constants[1].relative_illumination[10]` | `0.19` | `0.1926` |
+| `relative_illumination_constants[1].relative_illumination[11]` | `0.23` | `0.2255` |
+| `relative_illumination_constants[1].relative_illumination[12]` | `0.26` | `0.2609` |
+| `relative_illumination_constants[1].relative_illumination[13]` | `0.3` | `0.2991` |
+| `relative_illumination_constants[1].relative_illumination[14]` | `0.34` | `0.3397` |
+| `relative_illumination_constants[1].relative_illumination[15]` | `0.38` | `0.3841` |
+| `relative_illumination_constants[1].relative_illumination[16]` | `0.43` | `0.4304` |
+| `relative_illumination_constants[1].relative_illumination[17]` | `0.48` | `0.4813` |
+| `relative_illumination_constants[1].relative_illumination[18]` | `0.54` | `0.535` |
+
+<details><summary>… 另 150 处</summary>
+
+| Path | Old | New |
+|---|---|---|
+| `relative_illumination_constants[1].relative_illumination[19]` | `0.6` | `0.5987` |
+| `relative_illumination_constants[1].relative_illumination[20]` | `0.7` | `0.6973` |
+| `relative_illumination_constants[1].relative_illumination[21]` | `0.83` | `0.8285` |
+| `relative_illumination_constants[1].relative_illumination[22]` | `0.99` | `0.9926` |
+| `relative_illumination_constants[1].relative_illumination[23]` | `1.2` | `1.1972` |
+| `relative_illumination_constants[1].relative_illumination[24]` | `1.45` | `1.4539` |
+| `relative_illumination_constants[1].relative_illumination[25]` | `1.77` | `1.7674` |
+| `relative_illumination_constants[1].relative_illumination[26]` | `2.17` | `2.172` |
+| `relative_illumination_constants[1].relative_illumination[27]` | `2.71` | `2.7079` |
+| `relative_illumination_constants[1].relative_illumination[28]` | `3.42` | `3.4218` |
+| `relative_illumination_constants[2].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[2].relative_illumination[2]` | `0.01` | `0.0074` |
+| `relative_illumination_constants[2].relative_illumination[3]` | `0.02` | `0.0231` |
+| `relative_illumination_constants[2].relative_illumination[4]` | `0.04` | `0.0411` |
+| `relative_illumination_constants[2].relative_illumination[5]` | `0.06` | `0.0617` |
+| `relative_illumination_constants[2].relative_illumination[6]` | `0.08` | `0.0841` |
+| `relative_illumination_constants[2].relative_illumination[7]` | `0.11` | `0.1089` |
+| `relative_illumination_constants[2].relative_illumination[8]` | `0.14` | `0.1354` |
+| `relative_illumination_constants[2].relative_illumination[9]` | `0.16` | `0.1638` |
+| `relative_illumination_constants[2].relative_illumination[10]` | `0.19` | `0.194` |
+| `relative_illumination_constants[2].relative_illumination[11]` | `0.23` | `0.2272` |
+| `relative_illumination_constants[2].relative_illumination[12]` | `0.26` | `0.2628` |
+| `relative_illumination_constants[2].relative_illumination[13]` | `0.3` | `0.3007` |
+| `relative_illumination_constants[2].relative_illumination[14]` | `0.34` | `0.3414` |
+| `relative_illumination_constants[2].relative_illumination[15]` | `0.39` | `0.3857` |
+| `relative_illumination_constants[2].relative_illumination[16]` | `0.43` | `0.4321` |
+| `relative_illumination_constants[2].relative_illumination[17]` | `0.48` | `0.483` |
+| `relative_illumination_constants[2].relative_illumination[18]` | `0.54` | `0.537` |
+| `relative_illumination_constants[2].relative_illumination[19]` | `0.6` | `0.5977` |
+| `relative_illumination_constants[2].relative_illumination[20]` | `0.7` | `0.6971` |
+| `relative_illumination_constants[2].relative_illumination[21]` | `0.83` | `0.8261` |
+| `relative_illumination_constants[2].relative_illumination[22]` | `0.99` | `0.9906` |
+| `relative_illumination_constants[2].relative_illumination[23]` | `1.19` | `1.1948` |
+| `relative_illumination_constants[2].relative_illumination[24]` | `1.44` | `1.4425` |
+| `relative_illumination_constants[2].relative_illumination[25]` | `1.76` | `1.7593` |
+| `relative_illumination_constants[2].relative_illumination[26]` | `2.16` | `2.1621` |
+| `relative_illumination_constants[2].relative_illumination[27]` | `2.71` | `2.7054` |
+| `relative_illumination_constants[2].relative_illumination[28]` | `3.38` | `3.3825` |
+| `relative_illumination_constants[3].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[3].relative_illumination[2]` | `0.01` | `0.0083` |
+| `relative_illumination_constants[3].relative_illumination[3]` | `0.02` | `0.0238` |
+| `relative_illumination_constants[3].relative_illumination[4]` | `0.04` | `0.0426` |
+| `relative_illumination_constants[3].relative_illumination[5]` | `0.06` | `0.063` |
+| `relative_illumination_constants[3].relative_illumination[6]` | `0.09` | `0.0854` |
+| `relative_illumination_constants[3].relative_illumination[7]` | `0.11` | `0.1105` |
+| `relative_illumination_constants[3].relative_illumination[8]` | `0.14` | `0.1365` |
+| `relative_illumination_constants[3].relative_illumination[9]` | `0.17` | `0.1651` |
+| `relative_illumination_constants[3].relative_illumination[10]` | `0.2` | `0.1954` |
+| `relative_illumination_constants[3].relative_illumination[11]` | `0.23` | `0.2294` |
+| `relative_illumination_constants[3].relative_illumination[12]` | `0.26` | `0.2641` |
+| `relative_illumination_constants[3].relative_illumination[13]` | `0.3` | `0.3022` |
+| `relative_illumination_constants[3].relative_illumination[14]` | `0.34` | `0.3429` |
+| `relative_illumination_constants[3].relative_illumination[15]` | `0.39` | `0.3871` |
+| `relative_illumination_constants[3].relative_illumination[16]` | `0.43` | `0.4342` |
+| `relative_illumination_constants[3].relative_illumination[17]` | `0.48` | `0.4845` |
+| `relative_illumination_constants[3].relative_illumination[18]` | `0.54` | `0.5395` |
+| `relative_illumination_constants[3].relative_illumination[19]` | `0.6` | `0.5992` |
+| `relative_illumination_constants[3].relative_illumination[20]` | `0.7` | `0.6955` |
+| `relative_illumination_constants[3].relative_illumination[21]` | `0.82` | `0.8242` |
+| `relative_illumination_constants[3].relative_illumination[22]` | `0.99` | `0.9884` |
+| `relative_illumination_constants[3].relative_illumination[23]` | `1.19` | `1.186` |
+| `relative_illumination_constants[3].relative_illumination[24]` | `1.44` | `1.4363` |
+| `relative_illumination_constants[3].relative_illumination[25]` | `1.75` | `1.7526` |
+| `relative_illumination_constants[3].relative_illumination[26]` | `2.16` | `2.156` |
+| `relative_illumination_constants[3].relative_illumination[27]` | `2.7` | `2.6973` |
+| `relative_illumination_constants[3].relative_illumination[28]` | `3.36` | `3.3624` |
+| `relative_illumination_constants[4].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[4].relative_illumination[2]` | `0.01` | `0.0091` |
+| `relative_illumination_constants[4].relative_illumination[3]` | `0.03` | `0.0251` |
+| `relative_illumination_constants[4].relative_illumination[4]` | `0.04` | `0.0442` |
+| `relative_illumination_constants[4].relative_illumination[5]` | `0.06` | `0.0644` |
+| `relative_illumination_constants[4].relative_illumination[6]` | `0.09` | `0.087` |
+| `relative_illumination_constants[4].relative_illumination[7]` | `0.11` | `0.1113` |
+| `relative_illumination_constants[4].relative_illumination[8]` | `0.14` | `0.1378` |
+| `relative_illumination_constants[4].relative_illumination[9]` | `0.17` | `0.1666` |
+| `relative_illumination_constants[4].relative_illumination[10]` | `0.2` | `0.1972` |
+| `relative_illumination_constants[4].relative_illumination[11]` | `0.23` | `0.2305` |
+| `relative_illumination_constants[4].relative_illumination[12]` | `0.27` | `0.2658` |
+| `relative_illumination_constants[4].relative_illumination[13]` | `0.3` | `0.3045` |
+| `relative_illumination_constants[4].relative_illumination[14]` | `0.34` | `0.3449` |
+| `relative_illumination_constants[4].relative_illumination[15]` | `0.39` | `0.389` |
+| `relative_illumination_constants[4].relative_illumination[16]` | `0.44` | `0.4358` |
+| `relative_illumination_constants[4].relative_illumination[17]` | `0.49` | `0.4864` |
+| `relative_illumination_constants[4].relative_illumination[18]` | `0.54` | `0.5414` |
+| `relative_illumination_constants[4].relative_illumination[19]` | `0.6` | `0.5999` |
+| `relative_illumination_constants[4].relative_illumination[20]` | `0.7` | `0.6954` |
+| `relative_illumination_constants[4].relative_illumination[21]` | `0.82` | `0.825` |
+| `relative_illumination_constants[4].relative_illumination[22]` | `0.98` | `0.9829` |
+| `relative_illumination_constants[4].relative_illumination[23]` | `1.18` | `1.1829` |
+| `relative_illumination_constants[4].relative_illumination[24]` | `1.43` | `1.4348` |
+| `relative_illumination_constants[4].relative_illumination[25]` | `1.75` | `1.7475` |
+| `relative_illumination_constants[4].relative_illumination[26]` | `2.15` | `2.1493` |
+| `relative_illumination_constants[4].relative_illumination[27]` | `2.67` | `2.6677` |
+| `relative_illumination_constants[4].relative_illumination[28]` | `3.35` | `3.3475` |
+| `relative_illumination_constants[5].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[5].relative_illumination[2]` | `0.01` | `0.0101` |
+| `relative_illumination_constants[5].relative_illumination[3]` | `0.03` | `0.026` |
+| `relative_illumination_constants[5].relative_illumination[4]` | `0.04` | `0.0449` |
+| `relative_illumination_constants[5].relative_illumination[5]` | `0.07` | `0.0657` |
+| `relative_illumination_constants[5].relative_illumination[6]` | `0.09` | `0.0888` |
+| `relative_illumination_constants[5].relative_illumination[7]` | `0.11` | `0.1128` |
+| `relative_illumination_constants[5].relative_illumination[8]` | `0.14` | `0.139` |
+| `relative_illumination_constants[5].relative_illumination[9]` | `0.17` | `0.1681` |
+| `relative_illumination_constants[5].relative_illumination[10]` | `0.2` | `0.1992` |
+| `relative_illumination_constants[5].relative_illumination[11]` | `0.23` | `0.2321` |
+| `relative_illumination_constants[5].relative_illumination[12]` | `0.27` | `0.2676` |
+| `relative_illumination_constants[5].relative_illumination[13]` | `0.31` | `0.3058` |
+| `relative_illumination_constants[5].relative_illumination[14]` | `0.35` | `0.3467` |
+| `relative_illumination_constants[5].relative_illumination[15]` | `0.39` | `0.3907` |
+| `relative_illumination_constants[5].relative_illumination[16]` | `0.44` | `0.4377` |
+| `relative_illumination_constants[5].relative_illumination[17]` | `0.49` | `0.4886` |
+| `relative_illumination_constants[5].relative_illumination[18]` | `0.54` | `0.5436` |
+| `relative_illumination_constants[5].relative_illumination[19]` | `0.6` | `0.6023` |
+| `relative_illumination_constants[5].relative_illumination[20]` | `0.69` | `0.6949` |
+| `relative_illumination_constants[5].relative_illumination[21]` | `0.82` | `0.8215` |
+| `relative_illumination_constants[5].relative_illumination[22]` | `0.98` | `0.9792` |
+| `relative_illumination_constants[5].relative_illumination[23]` | `1.18` | `1.1783` |
+| `relative_illumination_constants[5].relative_illumination[24]` | `1.43` | `1.4296` |
+| `relative_illumination_constants[5].relative_illumination[25]` | `1.74` | `1.7417` |
+| `relative_illumination_constants[5].relative_illumination[26]` | `2.14` | `2.1432` |
+| `relative_illumination_constants[5].relative_illumination[27]` | `2.66` | `2.6562` |
+| `relative_illumination_constants[5].relative_illumination[28]` | `3.33` | `3.3342` |
+| `relative_illumination_constants[6].relative_illumination[1]` | `0.0` | `0.0005` |
+| `relative_illumination_constants[6].relative_illumination[2]` | `0.01` | `0.0107` |
+| `relative_illumination_constants[6].relative_illumination[3]` | `0.03` | `0.0275` |
+| `relative_illumination_constants[6].relative_illumination[4]` | `0.05` | `0.0459` |
+| `relative_illumination_constants[6].relative_illumination[5]` | `0.07` | `0.0667` |
+| `relative_illumination_constants[6].relative_illumination[6]` | `0.09` | `0.0899` |
+| `relative_illumination_constants[6].relative_illumination[7]` | `0.11` | `0.1145` |
+| `relative_illumination_constants[6].relative_illumination[8]` | `0.14` | `0.141` |
+| `relative_illumination_constants[6].relative_illumination[9]` | `0.17` | `0.1698` |
+| `relative_illumination_constants[6].relative_illumination[10]` | `0.2` | `0.2003` |
+| `relative_illumination_constants[6].relative_illumination[11]` | `0.23` | `0.2338` |
+| `relative_illumination_constants[6].relative_illumination[12]` | `0.27` | `0.2696` |
+| `relative_illumination_constants[6].relative_illumination[13]` | `0.31` | `0.3076` |
+| `relative_illumination_constants[6].relative_illumination[14]` | `0.35` | `0.3493` |
+| `relative_illumination_constants[6].relative_illumination[15]` | `0.39` | `0.3931` |
+| `relative_illumination_constants[6].relative_illumination[16]` | `0.44` | `0.4402` |
+| `relative_illumination_constants[6].relative_illumination[17]` | `0.49` | `0.4907` |
+| `relative_illumination_constants[6].relative_illumination[18]` | `0.55` | `0.5452` |
+| `relative_illumination_constants[6].relative_illumination[19]` | `0.6` | `0.6041` |
+| `relative_illumination_constants[6].relative_illumination[20]` | `0.69` | `0.693` |
+| `relative_illumination_constants[6].relative_illumination[21]` | `0.82` | `0.8193` |
+| `relative_illumination_constants[6].relative_illumination[22]` | `0.98` | `0.9773` |
+| `relative_illumination_constants[6].relative_illumination[23]` | `1.17` | `1.1746` |
+| `relative_illumination_constants[6].relative_illumination[24]` | `1.42` | `1.4248` |
+| `relative_illumination_constants[6].relative_illumination[25]` | `1.74` | `1.7363` |
+| `relative_illumination_constants[6].relative_illumination[26]` | `2.12` | `2.1209` |
+| `relative_illumination_constants[6].relative_illumination[27]` | `2.64` | `2.6447` |
+| `relative_illumination_constants[6].relative_illumination[28]` | `3.32` | `3.3206` |
+
+</details>
+> 仅保留前 200 处（共 56520 处）。
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD35-100E/relative_illumination_content_c0_t2.json`**
+
+JSON 按值比对（与键序无关）: **56326 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `aperture[7]` | `72` | `64` |
+| `aperture[8]` | `84` | `68` |
+| `aperture[9]` | — | `72` |
+| `aperture[10]` | — | `84` |
+| `aperture[11]` | — | `96` |
+| `relative_illumination_constants[0].relative_illumination[1]` | `0.01` | `0.0099` |
+| `relative_illumination_constants[0].relative_illumination[2]` | `0.02` | `0.0245` |
+| `relative_illumination_constants[0].relative_illumination[3]` | `0.04` | `0.0407` |
+| `relative_illumination_constants[0].relative_illumination[4]` | `0.06` | `0.0576` |
+| `relative_illumination_constants[0].relative_illumination[5]` | `0.08` | `0.0763` |
+| `relative_illumination_constants[0].relative_illumination[6]` | `0.1` | `0.0959` |
+| `relative_illumination_constants[0].relative_illumination[7]` | `0.12` | `0.1174` |
+| `relative_illumination_constants[0].relative_illumination[8]` | `0.14` | `0.1396` |
+| `relative_illumination_constants[0].relative_illumination[9]` | `0.16` | `0.1636` |
+| `relative_illumination_constants[0].relative_illumination[10]` | `0.19` | `0.1889` |
+| `relative_illumination_constants[0].relative_illumination[11]` | `0.22` | `0.2161` |
+| `relative_illumination_constants[0].relative_illumination[12]` | `0.25` | `0.2455` |
+| `relative_illumination_constants[0].relative_illumination[13]` | `0.28` | `0.2757` |
+| `relative_illumination_constants[0].relative_illumination[14]` | `0.31` | `0.3086` |
+| `relative_illumination_constants[0].relative_illumination[15]` | `0.34` | `0.3431` |
+| `relative_illumination_constants[0].relative_illumination[16]` | `0.38` | `0.3804` |
+| `relative_illumination_constants[0].relative_illumination[17]` | `0.42` | `0.4195` |
+| `relative_illumination_constants[0].relative_illumination[18]` | `0.46` | `0.4608` |
+| `relative_illumination_constants[0].relative_illumination[19]` | `0.51` | `0.5058` |
+| `relative_illumination_constants[0].relative_illumination[20]` | `0.55` | `0.5525` |
+| `relative_illumination_constants[0].relative_illumination[21]` | `0.6` | `0.6022` |
+| `relative_illumination_constants[0].relative_illumination[22]` | `0.66` | `0.6591` |
+| `relative_illumination_constants[0].relative_illumination[23]` | `0.75` | `0.7541` |
+| `relative_illumination_constants[0].relative_illumination[24]` | `0.88` | `0.8818` |
+| `relative_illumination_constants[0].relative_illumination[25]` | `1.04` | `1.0417` |
+| `relative_illumination_constants[0].relative_illumination[26]` | `1.24` | `1.2415` |
+| `relative_illumination_constants[0].relative_illumination[27]` | `1.48` | `1.4836` |
+| `relative_illumination_constants[0].relative_illumination[28]` | `1.79` | `1.7933` |
+| `relative_illumination_constants[1].relative_illumination[1]` | `0.01` | `0.0108` |
+| `relative_illumination_constants[1].relative_illumination[2]` | `0.03` | `0.026` |
+| `relative_illumination_constants[1].relative_illumination[3]` | `0.04` | `0.0418` |
+| `relative_illumination_constants[1].relative_illumination[4]` | `0.06` | `0.059` |
+| `relative_illumination_constants[1].relative_illumination[5]` | `0.08` | `0.0772` |
+| `relative_illumination_constants[1].relative_illumination[6]` | `0.1` | `0.0974` |
+| `relative_illumination_constants[1].relative_illumination[7]` | `0.12` | `0.1187` |
+| `relative_illumination_constants[1].relative_illumination[8]` | `0.14` | `0.141` |
+| `relative_illumination_constants[1].relative_illumination[9]` | `0.16` | `0.1649` |
+| `relative_illumination_constants[1].relative_illumination[10]` | `0.19` | `0.1906` |
+| `relative_illumination_constants[1].relative_illumination[11]` | `0.22` | `0.2173` |
+| `relative_illumination_constants[1].relative_illumination[12]` | `0.25` | `0.247` |
+| `relative_illumination_constants[1].relative_illumination[13]` | `0.28` | `0.2772` |
+| `relative_illumination_constants[1].relative_illumination[14]` | `0.31` | `0.3101` |
+| `relative_illumination_constants[1].relative_illumination[15]` | `0.35` | `0.3452` |
+| `relative_illumination_constants[1].relative_illumination[16]` | `0.38` | `0.3818` |
+| `relative_illumination_constants[1].relative_illumination[17]` | `0.42` | `0.4213` |
+
+<details><summary>… 另 150 处</summary>
+
+| Path | Old | New |
+|---|---|---|
+| `relative_illumination_constants[1].relative_illumination[18]` | `0.46` | `0.4624` |
+| `relative_illumination_constants[1].relative_illumination[19]` | `0.51` | `0.507` |
+| `relative_illumination_constants[1].relative_illumination[20]` | `0.55` | `0.5539` |
+| `relative_illumination_constants[1].relative_illumination[21]` | `0.6` | `0.604` |
+| `relative_illumination_constants[1].relative_illumination[22]` | `0.66` | `0.6597` |
+| `relative_illumination_constants[1].relative_illumination[23]` | `0.75` | `0.7514` |
+| `relative_illumination_constants[1].relative_illumination[24]` | `0.88` | `0.8788` |
+| `relative_illumination_constants[1].relative_illumination[25]` | `1.04` | `1.0383` |
+| `relative_illumination_constants[1].relative_illumination[26]` | `1.23` | `1.2308` |
+| `relative_illumination_constants[1].relative_illumination[27]` | `1.47` | `1.4744` |
+| `relative_illumination_constants[1].relative_illumination[28]` | `1.78` | `1.7826` |
+| `relative_illumination_constants[2].relative_illumination[1]` | `0.01` | `0.0121` |
+| `relative_illumination_constants[2].relative_illumination[2]` | `0.03` | `0.0267` |
+| `relative_illumination_constants[2].relative_illumination[3]` | `0.04` | `0.0427` |
+| `relative_illumination_constants[2].relative_illumination[4]` | `0.06` | `0.0603` |
+| `relative_illumination_constants[2].relative_illumination[5]` | `0.08` | `0.0788` |
+| `relative_illumination_constants[2].relative_illumination[6]` | `0.1` | `0.0984` |
+| `relative_illumination_constants[2].relative_illumination[7]` | `0.12` | `0.1196` |
+| `relative_illumination_constants[2].relative_illumination[8]` | `0.14` | `0.1421` |
+| `relative_illumination_constants[2].relative_illumination[9]` | `0.17` | `0.1655` |
+| `relative_illumination_constants[2].relative_illumination[10]` | `0.19` | `0.1915` |
+| `relative_illumination_constants[2].relative_illumination[11]` | `0.22` | `0.2186` |
+| `relative_illumination_constants[2].relative_illumination[12]` | `0.25` | `0.2477` |
+| `relative_illumination_constants[2].relative_illumination[13]` | `0.28` | `0.2784` |
+| `relative_illumination_constants[2].relative_illumination[14]` | `0.31` | `0.3108` |
+| `relative_illumination_constants[2].relative_illumination[15]` | `0.35` | `0.346` |
+| `relative_illumination_constants[2].relative_illumination[16]` | `0.38` | `0.3825` |
+| `relative_illumination_constants[2].relative_illumination[17]` | `0.42` | `0.4218` |
+| `relative_illumination_constants[2].relative_illumination[18]` | `0.46` | `0.4641` |
+| `relative_illumination_constants[2].relative_illumination[19]` | `0.51` | `0.5085` |
+| `relative_illumination_constants[2].relative_illumination[20]` | `0.55` | `0.555` |
+| `relative_illumination_constants[2].relative_illumination[21]` | `0.61` | `0.6057` |
+| `relative_illumination_constants[2].relative_illumination[22]` | `0.66` | `0.6593` |
+| `relative_illumination_constants[2].relative_illumination[23]` | `0.75` | `0.7501` |
+| `relative_illumination_constants[2].relative_illumination[24]` | `0.88` | `0.8761` |
+| `relative_illumination_constants[2].relative_illumination[25]` | `1.03` | `1.0283` |
+| `relative_illumination_constants[2].relative_illumination[26]` | `1.22` | `1.2227` |
+| `relative_illumination_constants[2].relative_illumination[27]` | `1.46` | `1.4648` |
+| `relative_illumination_constants[2].relative_illumination[28]` | `1.77` | `1.7725` |
+| `relative_illumination_constants[3].relative_illumination[1]` | `0.01` | `0.0121` |
+| `relative_illumination_constants[3].relative_illumination[2]` | `0.03` | `0.0271` |
+| `relative_illumination_constants[3].relative_illumination[3]` | `0.04` | `0.0431` |
+| `relative_illumination_constants[3].relative_illumination[4]` | `0.06` | `0.0604` |
+| `relative_illumination_constants[3].relative_illumination[5]` | `0.08` | `0.0789` |
+| `relative_illumination_constants[3].relative_illumination[6]` | `0.1` | `0.0989` |
+| `relative_illumination_constants[3].relative_illumination[7]` | `0.12` | `0.1196` |
+| `relative_illumination_constants[3].relative_illumination[8]` | `0.14` | `0.1422` |
+| `relative_illumination_constants[3].relative_illumination[9]` | `0.17` | `0.166` |
+| `relative_illumination_constants[3].relative_illumination[10]` | `0.19` | `0.1919` |
+| `relative_illumination_constants[3].relative_illumination[11]` | `0.22` | `0.2191` |
+| `relative_illumination_constants[3].relative_illumination[12]` | `0.25` | `0.2476` |
+| `relative_illumination_constants[3].relative_illumination[13]` | `0.28` | `0.2785` |
+| `relative_illumination_constants[3].relative_illumination[14]` | `0.31` | `0.3113` |
+| `relative_illumination_constants[3].relative_illumination[15]` | `0.35` | `0.3464` |
+| `relative_illumination_constants[3].relative_illumination[16]` | `0.38` | `0.3827` |
+| `relative_illumination_constants[3].relative_illumination[17]` | `0.42` | `0.4221` |
+| `relative_illumination_constants[3].relative_illumination[18]` | `0.46` | `0.4648` |
+| `relative_illumination_constants[3].relative_illumination[19]` | `0.51` | `0.5083` |
+| `relative_illumination_constants[3].relative_illumination[20]` | `0.56` | `0.5553` |
+| `relative_illumination_constants[3].relative_illumination[21]` | `0.61` | `0.6054` |
+| `relative_illumination_constants[3].relative_illumination[22]` | `0.66` | `0.6594` |
+| `relative_illumination_constants[3].relative_illumination[23]` | `0.75` | `0.7472` |
+| `relative_illumination_constants[3].relative_illumination[24]` | `0.87` | `0.8682` |
+| `relative_illumination_constants[3].relative_illumination[25]` | `1.02` | `1.0219` |
+| `relative_illumination_constants[3].relative_illumination[26]` | `1.21` | `1.2138` |
+| `relative_illumination_constants[3].relative_illumination[27]` | `1.46` | `1.456` |
+| `relative_illumination_constants[3].relative_illumination[28]` | `1.76` | `1.763` |
+| `relative_illumination_constants[4].relative_illumination[1]` | `0.01` | `0.0115` |
+| `relative_illumination_constants[4].relative_illumination[2]` | `0.03` | `0.0263` |
+| `relative_illumination_constants[4].relative_illumination[3]` | `0.04` | `0.0425` |
+| `relative_illumination_constants[4].relative_illumination[5]` | `0.08` | `0.0781` |
+| `relative_illumination_constants[4].relative_illumination[6]` | `0.1` | `0.0979` |
+| `relative_illumination_constants[4].relative_illumination[7]` | `0.12` | `0.1189` |
+| `relative_illumination_constants[4].relative_illumination[8]` | `0.14` | `0.1414` |
+| `relative_illumination_constants[4].relative_illumination[9]` | `0.16` | `0.1649` |
+| `relative_illumination_constants[4].relative_illumination[10]` | `0.19` | `0.1909` |
+| `relative_illumination_constants[4].relative_illumination[11]` | `0.22` | `0.2183` |
+| `relative_illumination_constants[4].relative_illumination[12]` | `0.25` | `0.2466` |
+| `relative_illumination_constants[4].relative_illumination[13]` | `0.28` | `0.2774` |
+| `relative_illumination_constants[4].relative_illumination[15]` | `0.35` | `0.3451` |
+| `relative_illumination_constants[4].relative_illumination[16]` | `0.38` | `0.3817` |
+| `relative_illumination_constants[4].relative_illumination[17]` | `0.42` | `0.4207` |
+| `relative_illumination_constants[4].relative_illumination[18]` | `0.46` | `0.4628` |
+| `relative_illumination_constants[4].relative_illumination[19]` | `0.51` | `0.5072` |
+| `relative_illumination_constants[4].relative_illumination[20]` | `0.55` | `0.5533` |
+| `relative_illumination_constants[4].relative_illumination[21]` | `0.6` | `0.6037` |
+| `relative_illumination_constants[4].relative_illumination[22]` | `0.66` | `0.6576` |
+| `relative_illumination_constants[4].relative_illumination[25]` | `1.01` | `1.0131` |
+| `relative_illumination_constants[4].relative_illumination[26]` | `1.2` | `1.2049` |
+| `relative_illumination_constants[4].relative_illumination[27]` | `1.45` | `1.4453` |
+| `relative_illumination_constants[4].relative_illumination[28]` | `1.74` | `1.7383` |
+| `relative_illumination_constants[5].relative_illumination[1]` | `0.01` | `0.0113` |
+| `relative_illumination_constants[5].relative_illumination[2]` | `0.03` | `0.0257` |
+| `relative_illumination_constants[5].relative_illumination[3]` | `0.04` | `0.0422` |
+| `relative_illumination_constants[5].relative_illumination[4]` | `0.06` | `0.0592` |
+| `relative_illumination_constants[5].relative_illumination[5]` | `0.08` | `0.0779` |
+| `relative_illumination_constants[5].relative_illumination[6]` | `0.1` | `0.0971` |
+| `relative_illumination_constants[5].relative_illumination[7]` | `0.12` | `0.1182` |
+| `relative_illumination_constants[5].relative_illumination[8]` | `0.14` | `0.1405` |
+| `relative_illumination_constants[5].relative_illumination[9]` | `0.16` | `0.1648` |
+| `relative_illumination_constants[5].relative_illumination[11]` | `0.22` | `0.2172` |
+| `relative_illumination_constants[5].relative_illumination[12]` | `0.25` | `0.246` |
+| `relative_illumination_constants[5].relative_illumination[13]` | `0.28` | `0.2766` |
+| `relative_illumination_constants[5].relative_illumination[14]` | `0.31` | `0.3092` |
+| `relative_illumination_constants[5].relative_illumination[15]` | `0.34` | `0.344` |
+| `relative_illumination_constants[5].relative_illumination[16]` | `0.38` | `0.3811` |
+| `relative_illumination_constants[5].relative_illumination[17]` | `0.42` | `0.4201` |
+| `relative_illumination_constants[5].relative_illumination[18]` | `0.46` | `0.4618` |
+| `relative_illumination_constants[5].relative_illumination[19]` | `0.51` | `0.506` |
+| `relative_illumination_constants[5].relative_illumination[20]` | `0.55` | `0.5524` |
+| `relative_illumination_constants[5].relative_illumination[21]` | `0.6` | `0.6025` |
+| `relative_illumination_constants[5].relative_illumination[22]` | `0.66` | `0.6556` |
+| `relative_illumination_constants[5].relative_illumination[23]` | `0.74` | `0.7353` |
+| `relative_illumination_constants[5].relative_illumination[24]` | `0.85` | `0.8542` |
+| `relative_illumination_constants[5].relative_illumination[25]` | `1.01` | `1.0061` |
+| `relative_illumination_constants[5].relative_illumination[26]` | `1.2` | `1.1961` |
+| `relative_illumination_constants[5].relative_illumination[27]` | `1.43` | `1.4271` |
+| `relative_illumination_constants[5].relative_illumination[28]` | `1.72` | `1.7234` |
+| `relative_illumination_constants[6].relative_illumination[1]` | `0.01` | `0.0096` |
+| `relative_illumination_constants[6].relative_illumination[2]` | `0.02` | `0.0247` |
+| `relative_illumination_constants[6].relative_illumination[3]` | `0.04` | `0.0404` |
+| `relative_illumination_constants[6].relative_illumination[4]` | `0.06` | `0.0575` |
+| `relative_illumination_constants[6].relative_illumination[5]` | `0.08` | `0.0759` |
+| `relative_illumination_constants[6].relative_illumination[6]` | `0.1` | `0.0952` |
+| `relative_illumination_constants[6].relative_illumination[7]` | `0.12` | `0.1163` |
+| `relative_illumination_constants[6].relative_illumination[8]` | `0.14` | `0.1385` |
+| `relative_illumination_constants[6].relative_illumination[9]` | `0.16` | `0.1626` |
+| `relative_illumination_constants[6].relative_illumination[10]` | `0.19` | `0.1877` |
+| `relative_illumination_constants[6].relative_illumination[11]` | `0.21` | `0.2147` |
+| `relative_illumination_constants[6].relative_illumination[12]` | `0.24` | `0.2438` |
+| `relative_illumination_constants[6].relative_illumination[13]` | `0.27` | `0.2743` |
+| `relative_illumination_constants[6].relative_illumination[14]` | `0.31` | `0.3071` |
+| `relative_illumination_constants[6].relative_illumination[15]` | `0.34` | `0.3413` |
+| `relative_illumination_constants[6].relative_illumination[16]` | `0.38` | `0.3779` |
+| `relative_illumination_constants[6].relative_illumination[17]` | `0.42` | `0.4172` |
+| `relative_illumination_constants[6].relative_illumination[18]` | `0.46` | `0.4586` |
+| `relative_illumination_constants[6].relative_illumination[19]` | `0.5` | `0.5031` |
+| `relative_illumination_constants[6].relative_illumination[20]` | `0.55` | `0.5496` |
+| `relative_illumination_constants[6].relative_illumination[21]` | `0.6` | `0.5997` |
+| `relative_illumination_constants[6].relative_illumination[22]` | `0.65` | `0.6528` |
+| `relative_illumination_constants[6].relative_illumination[23]` | `0.73` | `0.7293` |
+| `relative_illumination_constants[6].relative_illumination[24]` | `0.85` | `0.8471` |
+| `relative_illumination_constants[6].relative_illumination[25]` | `1.0` | `0.9971` |
+| `relative_illumination_constants[6].relative_illumination[26]` | `1.18` | `1.1792` |
+| `relative_illumination_constants[6].relative_illumination[27]` | `1.41` | `1.4125` |
+| `relative_illumination_constants[6].relative_illumination[28]` | `1.71` | `1.7051` |
+| `relative_illumination_constants[7].relative_illumination[1]` | `0.01` | `0.0087` |
+| `relative_illumination_constants[7].relative_illumination[2]` | `0.02` | `0.0233` |
+| `relative_illumination_constants[7].relative_illumination[3]` | `0.04` | `0.039` |
+| `relative_illumination_constants[7].relative_illumination[4]` | `0.06` | `0.056` |
+
+</details>
+> 仅保留前 200 处（共 56326 处）。
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD35-75/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD38V/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD45/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD45P/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD55V/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD65/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD65E/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD75P/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD80/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD90/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD90V/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`XCD90VII/pdaf_content.json`**
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `_comments[14]` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model, see https://confluence-rd.djicorp.com/display/TP1932/06+Vignetting+model"` | `"p, r, a, b, c, d, alpha, beta: param in vignetting model"` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+**`lens_config.json`**
+
+JSON 按值比对（与键序无关）: **6 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `lens_config._comments[1]` | `"Date 2026-11-03 18:57:56.082549"` | `"Date 2026-11-05 12:19:03.324159"` |
+| `lens_config.lenses[0].base_data.id` | `2019` | `2023` |
+| `lens_config.lenses[1].base_data.focal_length` | `90000` | `135000` |
+| `lens_config.lenses[1].base_data.id` | `2020` | `2024` |
+| `lens_config.lenses[2].base_data.id` | `2020` | `2025` |
+| `lens_config.lenses[3].base_data.id` | `2021` | `2026` |
+
+> 超出总行数预算, 未生成（完整内容见旧/新 fw root）
+
+</details>
 
 ## ELF Symbols
 
@@ -44232,6 +47334,8 @@ storage_status=
 
 ### `/etc/aaa/ae/ae_imx861.json`
 
+JSON 按值比对（与键序无关）: **0 处差异** —— 文本差异均为键序/格式重排。
+
 588 行
 
 ````diff
@@ -44968,6 +48072,15 @@ storage_status=
 
 ### `/etc/cam_log_format.json`
 
+JSON 按值比对（与键序无关）: **4 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `progress_groups[name="dji_camera3"]` | `{"Remarks": "Master", "log_path_groups": [{"path": "/blackbox/camera/log/cam_00.log"}, {"path": "/blackbox/camera/log/cam_01.log"}], "module_groups": [{"name...` | — |
+| `progress_groups[name="dji_rcam"]` | `{"Remarks": "Master", "log_path_groups": [{"path": "/blackbox/camera/log/cam_00.log"}, {"path": "/blackbox/camera/log/cam_01.log"}], "module_groups": [{"name...` | — |
+| `progress_groups[name="dcam_camera3"]` | — | `{"Remarks": "Master", "log_path_groups": [{"path": "/blackbox/camera/log/cam_00.log"}, {"path": "/blackbox/camera/log/cam_01.log"}], "module_groups": [{"name...` |
+| `progress_groups[name="rcam"]` | — | `{"Remarks": "Master", "log_path_groups": [{"path": "/blackbox/camera/log/cam_00.log"}, {"path": "/blackbox/camera/log/cam_01.log"}], "module_groups": [{"name...` |
+
 20 行（截断）
 
 ````diff
@@ -44977,17 +48090,38 @@ storage_status=
 
 ### `/etc/device_table.json`
 
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `host_info.vendor_name` | `"DJI"` | `"PLT"` |
+
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
 ### `/etc/et_product_whitelist.json`
+
+JSON 按值比对（与键序无关）: **2 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `counts` | `57` | `58` |
+| `module_whitelist_sheet[module="camera"].whitelist[8]` | — | `"fw_hb_tether_connect"` |
 
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
 ### `/etc/hb_exmcu_sensor_test.json`
 
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `sensor_info[sensor_name="hb_exmcu"].sensor_mode[10]` | `"IMX861_4K3K_11b_MDJI_A2_100P"` | `"IMX861_4K3K_11b_MDCAM_A2_100P"` |
+
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
 ### `/etc/imx861_sensor_evaluate.json`
+
+JSON 按值比对（与键序无关）: **0 处差异** —— 文本差异均为键序/格式重排。
 
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
@@ -45021,13 +48155,36 @@ storage_status=
 
 ### `/etc/ppt/elldn-data_set_0-stress_param_0.json`
 
+JSON 按值比对（与键序无关）: **2 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `nn_test.images[input_filename="DJI_20231122171635_0003_Z.raw"]` | `{"blend_ratio": 0.7, "crc": 26606, "crop_ratio": 1.9, "img_height": 2748, "img_width": 3664, "input_filename": "DJI_20231122171635_0003_Z.raw", "iso": 3200, ...` | — |
+| `nn_test.images[input_filename="HBL_20231122171635_0003_Z.raw"]` | — | `{"blend_ratio": 0.7, "crc": 26606, "crop_ratio": 1.9, "img_height": 2748, "img_width": 3664, "input_filename": "HBL_20231122171635_0003_Z.raw", "iso": 3200, ...` |
+
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
 ### `/etc/sysmode_param_manager.json`
 
+JSON 按值比对（与键序无关）: **4 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `param_manager.sysmode.hash_level` | `"AUTH_DJIGO"` | `"AUTH_PLTGO"` |
+| `param_manager.sysmode.channels[host=3]` | `{"active": 1, "host": 3, "index": 0, "name": "flyctrl"}` | — |
+| `param_manager.sysmode.channels[host=31]` | `{"active": 1, "host": 31, "index": 7, "name": "interconnect_service"}` | — |
+| `param_manager.sysmode.channels[host=2].name` | `"djigo"` | `"pltgo"` |
+
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
 ### `/etc/test_blackbox_v2.json`
+
+JSON 按值比对（与键序无关）: **2 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `process.dji_blackbox` | `{"log": {"default_channel": "console_log", "default_format": ["basic"], "default_level": "warning", "default_mask": "enable_all"}}` | — |
+| `process.plt_blackbox` | — | `{"log": {"default_channel": "console_log", "default_format": ["basic"], "default_level": "warning", "default_mask": "enable_all"}}` |
 
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
@@ -45053,9 +48210,23 @@ storage_status=
 
 ### `/etc/wms.json`
 
+JSON 按值比对（与键序无关）: **3 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `general_info.def_bt_name` | `"DJI-default"` | `"Hasselblad-default"` |
+| `general_info.dji_gui_host_id` | `"0x1705"` | — |
+| `general_info.conn_gui_host_id` | — | `"0x1705"` |
+
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
 ### `/etc/wms_feature.json`
+
+JSON 按值比对（与键序无关）: **1 处差异**。
+
+| Path | Old | New |
+|---|---|---|
+| `common_features.feature_quick_conn_crypt` | — | `1` |
 
 > 超出总行数预算, 未生成（完整内容见旧/新 fw root）
 
